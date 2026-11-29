@@ -39,7 +39,8 @@ const PRenderer: FC<PProps> = ({ text }) => {
         if (item.type === 'em') {
             return <EmRenderer key={i} text={item.text} />;
         }
-        return null;
+        const _exhaustiveCheck: never = item;
+        return _exhaustiveCheck;
     };
     return <p>{text.map(renderText)}</p>;
 };
@@ -61,7 +62,17 @@ export const CultureNotesTab: FC = () => {
                 if (note.type === 'p') {
                     return <PRenderer key={index} text={note.text} />;
                 }
-                return null;
+                if (note.type === 'ul') {
+                    return (
+                        <ul key={index}>
+                            {note.text.map((textItem, textIndex) => (
+                                <li key={textIndex}>{textItem}</li>
+                            ))}
+                        </ul>
+                    );
+                }
+                const _exhaustiveCheck: never = note;
+                return _exhaustiveCheck;
             })}
         </article>
     );

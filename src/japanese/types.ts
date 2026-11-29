@@ -225,6 +225,15 @@ const EmSchema = z
 
 export type Em = z.infer<typeof EmSchema>;
 
+const UlSchema = z
+    .object({
+        type: z.literal('ul'),
+        text: z.array(z.string()),
+    })
+    .readonly();
+
+export type Ul = z.infer<typeof UlSchema>;
+
 const ParagraphSchema = z
     .object({
         type: z.literal('p'),
@@ -234,7 +243,7 @@ const ParagraphSchema = z
 
 export type Paragraph = z.infer<typeof ParagraphSchema>;
 
-const CultureNotesSchema = z.array(z.union([ParagraphSchema, H3Schema])).readonly();
+const CultureNotesSchema = z.array(z.union([ParagraphSchema, H3Schema, UlSchema])).readonly();
 
 export type CultureNotes = z.infer<typeof CultureNotesSchema>;
 

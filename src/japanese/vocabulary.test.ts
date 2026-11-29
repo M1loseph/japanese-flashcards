@@ -60,6 +60,9 @@ describe('vocabulary', () => {
             '67b581ee-e495-4fa7-8021-f7f2c038166b',
             '274f644a-d4cc-4575-b213-d8ac8761eb44',
             'ba4a046b-20e6-4388-b82c-284c0fb19849',
+            '69244b18-818a-4325-8c8c-1cbf3062057a',
+            'dc6da191-26c8-4611-9f59-edebe03031ff',
+            '4d50c9b9-830c-44e9-a066-1ae6d1c9d3ac',
         ]);
 
         const shouldBeFilteredOut = (word: TranslatedJapaneseText) =>
