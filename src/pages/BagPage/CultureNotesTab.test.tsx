@@ -25,12 +25,13 @@ const renderCultureNotes = (wordBag: WordBag) =>
     );
 
 describe('CultureNotesTab', () => {
-    it('renders headings and paragraphs with inline formatting', () => {
+    it('renders headings, paragraphs with inline formatting, and lists', () => {
         renderCultureNotes({
             ...bag,
             cultureNotes: [
                 { type: 'h3', text: 'Floor numbering' },
                 { type: 'p', text: 'A plain paragraph.' },
+                { type: 'ul', text: ['First floor', 'Second floor'] },
                 {
                     type: 'p',
                     text: [
@@ -41,11 +42,12 @@ describe('CultureNotesTab', () => {
                         ' after.',
                     ],
                 },
+                { type: 'ul', text: ['Basement', 'Ground floor'] },
             ],
         });
 
         expect(screen.getByRole('article').innerHTML).toBe(
-            '<h3>Floor numbering</h3><p>A plain paragraph.</p><p>Before <strong>important</strong> and <em>emphasis</em> after.</p>',
+            '<h3>Floor numbering</h3><p>A plain paragraph.</p><ul><li>First floor</li><li>Second floor</li></ul><p>Before <strong>important</strong> and <em>emphasis</em> after.</p><ul><li>Basement</li><li>Ground floor</li></ul>',
         );
     });
 

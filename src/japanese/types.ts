@@ -237,13 +237,13 @@ export type Ul = z.infer<typeof UlSchema>;
 const ParagraphSchema = z
     .object({
         type: z.literal('p'),
-        text: z.string().or(z.array(z.union([z.string(), StrongSchema, EmSchema, UlSchema]))),
+        text: z.string().or(z.array(z.union([z.string(), StrongSchema, EmSchema]))),
     })
     .readonly();
 
 export type Paragraph = z.infer<typeof ParagraphSchema>;
 
-const CultureNotesSchema = z.array(z.union([ParagraphSchema, H3Schema])).readonly();
+const CultureNotesSchema = z.array(z.union([ParagraphSchema, H3Schema, UlSchema])).readonly();
 
 export type CultureNotes = z.infer<typeof CultureNotesSchema>;
 

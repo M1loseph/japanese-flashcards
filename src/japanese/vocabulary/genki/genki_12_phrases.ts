@@ -69,11 +69,11 @@ export const genki12PhrasesBag: WordBag = {
                     text: 'なんです',
                 },
                 ' for na adjectives and nouns. So for example the following two sentences use it:',
-                {
-                    type: 'ul',
-                    text: ['バスが来なかったんです。', '寒いんです。', '元気なんです。'],
-                },
             ],
+        },
+        {
+            type: 'ul',
+            text: ['バスが来なかったんです。', '寒いんです。', '元気なんです。'],
         },
     ],
 };
