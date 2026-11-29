@@ -58,17 +58,17 @@ export const genki12PhrasesBag: WordBag = {
                     type: 'strong',
                     text: 'んです',
                 },
-                ' to the end of a short form verb. For adjective, you add ',
+                ' to the end of a short form verb. For adjectives, you add ',
                 {
                     type: 'strong',
                     text: 'んです',
                 },
-                'for i adjectives and ',
+                ' for i adjectives and ',
                 {
                     type: 'strong',
                     text: 'なんです',
                 },
-                ' for na adjectives and nouns. So for example the following two sentences use it:',
+                ' for na adjectives and nouns. So for example the following sentences use it:',
             ],
         },
         {
