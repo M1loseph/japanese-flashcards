@@ -225,10 +225,19 @@ const EmSchema = z
 
 export type Em = z.infer<typeof EmSchema>;
 
+const UlSchema = z
+    .object({
+        type: z.literal('ul'),
+        text: z.array(z.string()),
+    })
+    .readonly();
+
+export type Ul = z.infer<typeof UlSchema>;
+
 const ParagraphSchema = z
     .object({
         type: z.literal('p'),
-        text: z.string().or(z.array(z.union([z.string(), StrongSchema, EmSchema]))),
+        text: z.string().or(z.array(z.union([z.string(), StrongSchema, EmSchema, UlSchema]))),
     })
     .readonly();
 

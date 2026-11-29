@@ -1,6 +1,6 @@
 import type { FC } from 'react';
 import { Navigate, useOutletContext, useParams } from 'react-router-dom';
-import type { Em, H3, Paragraph, Strong, WordBag } from '../../japanese/types';
+import type { Em, H3, Paragraph, Strong, Ul, WordBag } from '../../japanese/types';
 
 interface H3Props {
     text: H3['text'];
@@ -29,7 +29,7 @@ const PRenderer: FC<PProps> = ({ text }) => {
         return <p>{text}</p>;
     }
 
-    const renderText = (item: string | Strong | Em, i: number) => {
+    const renderText = (item: string | Strong | Em | Ul, i: number) => {
         if (typeof item === 'string') {
             return item;
         }
@@ -38,6 +38,15 @@ const PRenderer: FC<PProps> = ({ text }) => {
         }
         if (item.type === 'em') {
             return <EmRenderer key={i} text={item.text} />;
+        }
+        if (item.type === 'ul') {
+            return (
+                <ul key={i}>
+                    {item.text.map((textItem, textIndex) => (
+                        <li key={textIndex}>{textItem}</li>
+                    ))}
+                </ul>
+            );
         }
         return null;
     };
