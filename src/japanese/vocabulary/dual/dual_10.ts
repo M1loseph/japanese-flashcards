@@ -23,6 +23,7 @@ const dual_10: TranslatedJapaneseText[] = [
         en: 'Please wash hands before eating.',
         pl: 'Proszę umyć ręce przed jedzeniem.',
         jp: { text: '食べる前に手を洗ってください。', pronunciation: 'たべるまえにてをあらってください。' },
+        description: 'When you use 前に (まえに), you must use に particle after it.',
     },
     {
         id: '720c5a5d-1db2-40e5-b661-4041b7b6bd6f',
@@ -127,6 +128,7 @@ const dual_10: TranslatedJapaneseText[] = [
         en: "Let's go to a restaurant before the movie.",
         pl: 'Chodźmy do restauracji przed filmem.',
         jp: { text: '映画の前にレストランに行きましょう。', pronunciation: 'えいがのまえにレストランにいきましょう。' },
+        description: 'When you use 前に (まえに), you must use に particle after it.',
     },
     {
         id: '783f189e-f1d2-4be2-a388-606c15c4d56a',
@@ -135,6 +137,7 @@ const dual_10: TranslatedJapaneseText[] = [
         en: 'After I eat, I watch TV.',
         pl: 'Po jedzeniu oglądam telewizję.',
         jp: { text: '食べた後でテレビを見ます。', pronunciation: 'たべたあとでテレビをみます。' },
+        description: 'When you use 後で (あとで), you must use で after it.'
     },
     {
         id: '3a1db949-d1ff-47cb-bc7a-027283f0b6e4',
