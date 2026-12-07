@@ -32,7 +32,7 @@ const sakura_5_10: TranslatedJapaneseText[] = [
     {
         id: '6603d5a3-bfd4-4924-bc3e-a4b5f0a75e53',
         type: 'noun',
-        en: 'Animal food / Bait',
+        en: 'Animal feed / Bait',
         pl: 'Karma dla zwierząt / Przynęta',
         jp: { text: '餌', pronunciation: 'えさ' },
     },
@@ -42,6 +42,35 @@ const sakura_5_10: TranslatedJapaneseText[] = [
         en: 'Santa Claus',
         pl: 'Święty Mikołaj',
         jp: { text: 'サンタ' },
+    },
+    {
+        id: 'cef4662e-3370-496e-92d4-aa0ff18eb6ca',
+        type: 'adjective',
+        adjective_type: 'i-adjective',
+        en: 'Correct',
+        pl: 'Poprawny',
+        jp: { text: '正しい', pronunciation: 'ただしい' },
+    },
+    {
+        id: '40071165-cb1a-40d6-846b-7aad666f0224',
+        type: 'noun',
+        en: 'Shape / Form',
+        pl: 'Kształt / Forma',
+        jp: { text: '形', pronunciation: 'かたち' },
+    },
+    {
+        id: '457b04e8-af79-4534-9b5e-d88cd40f62c3',
+        type: 'noun',
+        en: 'Topic / Theme',
+        pl: 'Temat',
+        jp: { text: 'テーマ' },
+    },
+    {
+        id: '4aac1a53-6998-45af-b4ae-fdc66f420e83',
+        type: 'noun',
+        en: 'Laptop',
+        pl: 'Laptop',
+        jp: { text: 'ノートパソコン' },
     },
 ];
 
