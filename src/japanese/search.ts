@@ -18,6 +18,7 @@ import { ordinalNumbersBag } from './vocabulary/counting/ordinalNumbers';
 import { directionsBag } from './vocabulary/directions';
 import { dual10Bag } from './vocabulary/dual/dual_10';
 import { dual11Bag } from './vocabulary/dual/dual_11';
+import { dual12Bag } from './vocabulary/dual/dual_12';
 import { dual1_4Bag } from './vocabulary/dual/dual_1_4';
 import { dual5_7Bag } from './vocabulary/dual/dual_5_7';
 import { dual8Bag } from './vocabulary/dual/dual_8';
@@ -137,7 +138,6 @@ import { secondsBag } from './vocabulary/time/seconds';
 import { sequenceOfDaysBag } from './vocabulary/time/sequenceOfDays';
 import { weekBag } from './vocabulary/time/week';
 import { yearsBag } from './vocabulary/time/years';
-import { dual12Bag } from './vocabulary/dual/dual_12';
 
 export const availableWordBags: readonly WordBag[] = [
     familyBag,
