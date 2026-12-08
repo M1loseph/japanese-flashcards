@@ -137,6 +137,7 @@ import { secondsBag } from './vocabulary/time/seconds';
 import { sequenceOfDaysBag } from './vocabulary/time/sequenceOfDays';
 import { weekBag } from './vocabulary/time/week';
 import { yearsBag } from './vocabulary/time/years';
+import { dual12Bag } from './vocabulary/dual/dual_12';
 
 export const availableWordBags: readonly WordBag[] = [
     familyBag,
@@ -275,6 +276,7 @@ export const availableWordBags: readonly WordBag[] = [
     dual9Bag,
     dual10Bag,
     dual11Bag,
+    dual12Bag,
 ] as const;
 
 export const findBagById: (id: string) => WordBag | undefined = (() => {
