@@ -18,6 +18,7 @@ import { ordinalNumbersBag } from './vocabulary/counting/ordinalNumbers';
 import { directionsBag } from './vocabulary/directions';
 import { dual10Bag } from './vocabulary/dual/dual_10';
 import { dual11Bag } from './vocabulary/dual/dual_11';
+import { dual12Bag } from './vocabulary/dual/dual_12';
 import { dual1_4Bag } from './vocabulary/dual/dual_1_4';
 import { dual5_7Bag } from './vocabulary/dual/dual_5_7';
 import { dual8Bag } from './vocabulary/dual/dual_8';
@@ -275,6 +276,7 @@ export const availableWordBags: readonly WordBag[] = [
     dual9Bag,
     dual10Bag,
     dual11Bag,
+    dual12Bag,
 ] as const;
 
 export const findBagById: (id: string) => WordBag | undefined = (() => {
