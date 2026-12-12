@@ -205,6 +205,13 @@ const dual_12: TranslatedJapaneseText[] = [
         pl: 'Przyjaciel pożyczył mi długopis.',
         jp: { text: '友達がペンを貸しました。', pronunciation: 'ともだちがペンをかしました。' },
     },
+    {
+        id: 'a32ef853-19f1-4ca7-8a1c-b31fb81a3fe8',
+        type: 'noun',
+        en: 'Roundabout',
+        pl: 'Rondo',
+        jp: { text: 'ロータリー' },
+    },
 ];
 
 export const dual12Bag: WordBag = {
