@@ -44,6 +44,28 @@ const genki_10_phrases: TranslatedJapaneseText[] = [
         pl: 'Pójdę do biblioteki albo do parku.',
         jp: { text: '図書館か公園に行きます。', pronunciation: 'としょかんかこうえんにいきます。' },
     },
+    {
+        id: 'a1c04268-e4ca-4ef5-ad0f-7db69eedbcc9',
+        type: 'phrase',
+        formality: 'formal',
+        en: 'Among Poland, Germany, and France, which country has the coldest climate?',
+        pl: 'Spośród Polski, Niemiec i Francji, który kraj ma najzimniejszy klimat?',
+        jp: {
+            text: 'ポーランド、ドイツ、フランスの中で、どの国が一番寒いですか。',
+            pronunciation: 'ポーランド、ドイツ、フランスのなかで、どのくにがいちばんさむいですか。',
+        },
+    },
+    {
+        id: '5244d6ee-c951-43f3-8746-bd61409e892b',
+        type: 'phrase',
+        formality: 'formal',
+        en: 'Among coffee, tea, and juice, which do you like the most?',
+        pl: 'Spośród kawy, herbaty i soku, co lubisz najbardziej?',
+        jp: {
+            text: 'コーヒー、紅茶、ジュースの中で、どれが一番好きですか。',
+            pronunciation: 'コーヒー、こうちゃ、ジュースのなかで、どれがいちばんすきですか。',
+        },
+    },
 ];
 
 export const genki10PhrasesBag: WordBag = {
