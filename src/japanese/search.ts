@@ -119,6 +119,7 @@ import { sakura4_8Bag } from './vocabulary/sakura/trimester_4/sakura_8';
 import { sakura4_9Bag } from './vocabulary/sakura/trimester_4/sakura_9';
 import { sakura5_1Bag } from './vocabulary/sakura/trimester_5/sakura_1';
 import { sakura5_10Bag } from './vocabulary/sakura/trimester_5/sakura_10';
+import { sakura5_11Bag } from './vocabulary/sakura/trimester_5/sakura_11';
 import { sakura5_2Bag } from './vocabulary/sakura/trimester_5/sakura_2';
 import { sakura5_3Bag } from './vocabulary/sakura/trimester_5/sakura_3';
 import { sakura5_4Bag } from './vocabulary/sakura/trimester_5/sakura_4';
@@ -269,6 +270,7 @@ export const availableWordBags: readonly WordBag[] = [
     sakura5_8Bag,
     sakura5_9Bag,
     sakura5_10Bag,
+    sakura5_11Bag,
     survivalPhrases_1Bag,
     dual1_4Bag,
     dual5_7Bag,
