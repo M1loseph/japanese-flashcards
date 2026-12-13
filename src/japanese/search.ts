@@ -4,6 +4,7 @@ import type { TranslatedJapaneseText, WordBag } from './types';
 import { countingAgeBag } from './vocabulary/counting/countingAge';
 import { countingBigThingsBag } from './vocabulary/counting/countingBigThings';
 import { countingBooksBag } from './vocabulary/counting/countingBooks';
+import { countingCountriesBag } from './vocabulary/counting/countingCountries';
 import { countingFloorsBag } from './vocabulary/counting/countingFloors';
 import { countingLoavesOfBreadBag } from './vocabulary/counting/countingLoavesOfBread';
 import { countingLongCylindricalThingsBag } from './vocabulary/counting/countingLongCylindricalThings';
@@ -19,6 +20,7 @@ import { directionsBag } from './vocabulary/directions';
 import { dual10Bag } from './vocabulary/dual/dual_10';
 import { dual11Bag } from './vocabulary/dual/dual_11';
 import { dual12Bag } from './vocabulary/dual/dual_12';
+import { dual13Bag } from './vocabulary/dual/dual_13';
 import { dual1_4Bag } from './vocabulary/dual/dual_1_4';
 import { dual5_7Bag } from './vocabulary/dual/dual_5_7';
 import { dual8Bag } from './vocabulary/dual/dual_8';
@@ -155,6 +157,7 @@ export const availableWordBags: readonly WordBag[] = [
     countingThinObjectsBag,
     countingRepetitiveActionsBag,
     countingLoavesOfBreadBag,
+    countingCountriesBag,
     ordinalNumbersBag,
     weekBag,
     hoursBag,
@@ -279,6 +282,7 @@ export const availableWordBags: readonly WordBag[] = [
     dual10Bag,
     dual11Bag,
     dual12Bag,
+    dual13Bag,
 ] as const;
 
 export const findBagById: (id: string) => WordBag | undefined = (() => {
