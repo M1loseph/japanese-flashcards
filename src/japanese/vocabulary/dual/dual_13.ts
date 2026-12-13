@@ -121,7 +121,7 @@ const dual_13: TranslatedJapaneseText[] = [
         type: 'phrase',
         formality: 'formal',
         en: 'You can play this game with two to four players.',
-        pl: 'W tę grę mogą grać od dwóch do czterech graczy.',
+        pl: 'W tę grę może grać od dwóch do czterech graczy.',
         jp: {
             text: 'このゲームは二人から四人までですることができます。',
             pronunciation: 'このゲームはふたりからよにんまでですることができます。',
