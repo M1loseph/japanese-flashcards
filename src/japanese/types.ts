@@ -192,7 +192,7 @@ const WordBagCategorySchema = z.enum([
     'sakura',
     'duolingo',
     'geography',
-    'japanesePod101',
+    'other',
     'dual',
 ]);
 
