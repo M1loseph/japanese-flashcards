@@ -129,6 +129,7 @@ const sakura_2_9: TranslatedJapaneseText[] = [
         id: '61e3aa35-ed57-4f52-94c5-6acb13e36bdd',
         type: 'verb',
         verb_type: 'suru',
+        transitivity: 'intransitive',
         en: 'To work too hard / To try too hard',
         pl: 'Pracować zbyt ciężko / Próbować zbyt mocno',
         jp: { text: '無理をする', pronunciation: 'むりをする' },
