@@ -48,6 +48,7 @@ const sakura_5_5: TranslatedJapaneseText[] = [
         id: 'a7eb8e24-653a-45c3-afc2-27d2d665821e',
         type: 'verb',
         verb_type: 'suru',
+        transitivity: 'intransitive',
         en: 'To eat out',
         pl: 'Jeść na mieście',
         jp: { text: '外食をする', pronunciation: 'がいしょくをする' },
