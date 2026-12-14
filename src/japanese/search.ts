@@ -141,6 +141,7 @@ import { secondsBag } from './vocabulary/time/seconds';
 import { sequenceOfDaysBag } from './vocabulary/time/sequenceOfDays';
 import { weekBag } from './vocabulary/time/week';
 import { yearsBag } from './vocabulary/time/years';
+import { usefulPhrasesBag } from './vocabulary/usefulPhrases';
 
 export const availableWordBags: readonly WordBag[] = [
     familyBag,
@@ -275,6 +276,7 @@ export const availableWordBags: readonly WordBag[] = [
     sakura5_10Bag,
     sakura5_11Bag,
     survivalPhrases_1Bag,
+    usefulPhrasesBag,
     dual1_4Bag,
     dual5_7Bag,
     dual8Bag,

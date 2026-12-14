@@ -3,8 +3,8 @@ import {
     IconAlarm,
     IconBook,
     IconDeviceMobile,
+    IconDice5,
     IconFlower,
-    IconHeadphones,
     IconSchool,
     IconStar,
     IconWorld,
@@ -74,9 +74,9 @@ const MainPage: FC = () => {
             icon: IconDeviceMobile,
         },
         {
-            name: 'JapanesePod101',
-            bags: groupedBags.get('japanesePod101') ?? [],
-            icon: IconHeadphones,
+            name: 'Other',
+            bags: groupedBags.get('other') ?? [],
+            icon: IconDice5,
         },
     ];
 

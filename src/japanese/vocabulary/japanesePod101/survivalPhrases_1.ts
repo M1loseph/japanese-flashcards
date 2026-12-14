@@ -66,7 +66,7 @@ const survivalPhrases_1: TranslatedJapaneseText[] = [
 
 export const survivalPhrases_1Bag: WordBag = {
     id: '4e04d568-1348-4e89-9d71-634301785779',
-    name: 'Survival Phrases #1',
-    category: 'japanesePod101',
+    name: 'Survival Phrases JapanesePod101 #1',
+    category: 'other',
     words: survivalPhrases_1,
 };
