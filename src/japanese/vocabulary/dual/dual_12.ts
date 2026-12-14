@@ -185,8 +185,8 @@ const dual_12: TranslatedJapaneseText[] = [
         type: 'verb',
         verb_type: 'godan',
         transitivity: 'transitive',
-        en: 'To lend',
-        pl: 'Pożyczyć komuś',
+        en: 'To lend / To rent out',
+        pl: 'Pożyczyć komuś / Wynająć komuś',
         jp: { text: '貸す', pronunciation: 'かす' },
     },
     {
@@ -211,6 +211,13 @@ const dual_12: TranslatedJapaneseText[] = [
         en: 'Roundabout',
         pl: 'Rondo',
         jp: { text: 'ロータリー' },
+    },
+    {
+        id: '812ad08c-0a3a-41ce-863e-e7eeb3207ba0',
+        type: 'noun',
+        en: 'Grove / Forest (manmade or sparse)',
+        pl: 'Gaj / Las (zasadzony przez człowieka lub rzadki)',
+        jp: { text: '林', pronunciation: 'はやし' },
     },
 ];
 
