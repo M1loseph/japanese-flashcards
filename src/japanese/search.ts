@@ -5,6 +5,7 @@ import { countingAgeBag } from './vocabulary/counting/countingAge';
 import { countingBigThingsBag } from './vocabulary/counting/countingBigThings';
 import { countingBooksBag } from './vocabulary/counting/countingBooks';
 import { countingCountriesBag } from './vocabulary/counting/countingCountries';
+import { countingCupsBag } from './vocabulary/counting/countingCups';
 import { countingFloorsBag } from './vocabulary/counting/countingFloors';
 import { countingLoavesOfBreadBag } from './vocabulary/counting/countingLoavesOfBread';
 import { countingLongCylindricalThingsBag } from './vocabulary/counting/countingLongCylindricalThings';
@@ -68,6 +69,7 @@ import { countriesAsiaBag } from './vocabulary/geography/countriesAsia';
 import { countriesEuropeBag } from './vocabulary/geography/countriesEurope';
 import { planetsBag } from './vocabulary/geography/planets';
 import { survivalPhrases_1Bag } from './vocabulary/japanesePod101/survivalPhrases_1';
+import { japaneseWithShunBag_1 } from './vocabulary/japaneseWithShun';
 import { sakura1_1Bag } from './vocabulary/sakura/trimester_1/sakura_1';
 import { sakura1_10Bag } from './vocabulary/sakura/trimester_1/sakura_10';
 import { sakura1_11Bag } from './vocabulary/sakura/trimester_1/sakura_11';
@@ -159,6 +161,7 @@ export const availableWordBags: readonly WordBag[] = [
     countingRepetitiveActionsBag,
     countingLoavesOfBreadBag,
     countingCountriesBag,
+    countingCupsBag,
     ordinalNumbersBag,
     weekBag,
     hoursBag,
@@ -275,6 +278,7 @@ export const availableWordBags: readonly WordBag[] = [
     sakura5_9Bag,
     sakura5_10Bag,
     sakura5_11Bag,
+    japaneseWithShunBag_1,
     survivalPhrases_1Bag,
     usefulPhrasesBag,
     dual1_4Bag,
