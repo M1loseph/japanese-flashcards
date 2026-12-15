@@ -143,6 +143,7 @@ import { sequenceOfDaysBag } from './vocabulary/time/sequenceOfDays';
 import { weekBag } from './vocabulary/time/week';
 import { yearsBag } from './vocabulary/time/years';
 import { usefulPhrasesBag } from './vocabulary/usefulPhrases';
+import { countingCupsBag } from './vocabulary/counting/countingCups';
 
 export const availableWordBags: readonly WordBag[] = [
     familyBag,
@@ -160,6 +161,7 @@ export const availableWordBags: readonly WordBag[] = [
     countingRepetitiveActionsBag,
     countingLoavesOfBreadBag,
     countingCountriesBag,
+    countingCupsBag,
     ordinalNumbersBag,
     weekBag,
     hoursBag,
