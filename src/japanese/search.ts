@@ -5,6 +5,7 @@ import { countingAgeBag } from './vocabulary/counting/countingAge';
 import { countingBigThingsBag } from './vocabulary/counting/countingBigThings';
 import { countingBooksBag } from './vocabulary/counting/countingBooks';
 import { countingCountriesBag } from './vocabulary/counting/countingCountries';
+import { countingCupsBag } from './vocabulary/counting/countingCups';
 import { countingFloorsBag } from './vocabulary/counting/countingFloors';
 import { countingLoavesOfBreadBag } from './vocabulary/counting/countingLoavesOfBread';
 import { countingLongCylindricalThingsBag } from './vocabulary/counting/countingLongCylindricalThings';
@@ -143,7 +144,6 @@ import { sequenceOfDaysBag } from './vocabulary/time/sequenceOfDays';
 import { weekBag } from './vocabulary/time/week';
 import { yearsBag } from './vocabulary/time/years';
 import { usefulPhrasesBag } from './vocabulary/usefulPhrases';
-import { countingCupsBag } from './vocabulary/counting/countingCups';
 
 export const availableWordBags: readonly WordBag[] = [
     familyBag,
