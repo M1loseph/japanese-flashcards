@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { z } from 'zod';
-import { availableWordBags } from './search';
+import { availableWordBags } from './search.ts';
 import type { TranslatedJapaneseText } from './types';
 
 const uuidSchema = z.uuidv4();
@@ -124,6 +124,20 @@ describe('vocabulary', () => {
                     ).toBe(true);
                 });
             });
+        });
+    });
+
+    it('all counting bags must have a question word', () => {
+        const knownExceptions = new Set(['05253d28-8ebf-4793-bcb2-11b117a36f86']);
+        const allowedQuestionWords = ['何', 'いくつ'];
+        availableWordBags.forEach((bag) => {
+            if (bag.category !== 'counting' || knownExceptions.has(bag.id)) {
+                return;
+            }
+            const hasQuestionWord = bag.words.some((word) =>
+                allowedQuestionWords.some((qw) => word.jp.text.includes(qw)),
+            );
+            expect(hasQuestionWord, `Counting bag ${bag.name} should have a question word`).toBe(true);
         });
     });
 });

@@ -10,7 +10,7 @@ import {
     IconSeedling,
     IconTool,
 } from '@tabler/icons-react';
-import dayjs from '../../dayjs';
+import dayjs from '../../dayjs.ts';
 import type { SRSStage } from './types';
 
 export const createSRSStages = (randomGenerator: () => number = Math.random): readonly SRSStage[] => {

@@ -1,5 +1,5 @@
-import { availableWordBags } from '../../japanese';
-import { shuffleArray } from '../../utils';
+import { availableWordBags } from '../../japanese/index.ts';
+import { shuffleArray } from '../../utils.ts';
 import type { WordLearningProgress } from './types';
 
 export const listWordsToReview = (reviews?: readonly WordLearningProgress[], now: Date = new Date()) => {

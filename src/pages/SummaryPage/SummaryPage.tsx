@@ -2,12 +2,12 @@ import { IconHome, IconRepeat } from '@tabler/icons-react';
 import { motion } from 'motion/react';
 import { useEffect, useState, type FC } from 'react';
 import { Navigate, useNavigate } from 'react-router';
-import { PaperPlaneIcon } from '../../assets/PaperPlaneIcon';
-import { useGameContext } from '../../services/GameContext';
+import { PaperPlaneIcon } from '../../assets/PaperPlaneIcon.tsx';
+import { useGameContext } from '../../services/GameContext/index.ts';
 import type { GameState } from '../../types/GameState';
-import { FixedSizePage } from '../common/FixedSizePage';
-import { Confetti } from './Confetti';
-import { useCountUp } from './useCountUp';
+import { FixedSizePage } from '../common/FixedSizePage.tsx';
+import { Confetti } from './Confetti.tsx';
+import { useCountUp } from './useCountUp.ts';
 
 interface SessionStats {
     totalCards: number;

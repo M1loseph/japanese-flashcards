@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { planSRSImportMerge } from './srsImport';
+import { planSRSImportMerge } from './srsImport.ts';
 
 describe('planSRSImportMerge', () => {
     it('classifies unchanged, upgraded, and new SRS entries', () => {

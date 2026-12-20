@@ -1,5 +1,5 @@
 import { describe, expect, it, vi } from 'vitest';
-import { mapPronunciation } from './utils';
+import { mapPronunciation } from './utils.ts';
 
 describe('mapPronunciation', () => {
     it('returns undefined without calling the mapper when pronunciation is absent', () => {

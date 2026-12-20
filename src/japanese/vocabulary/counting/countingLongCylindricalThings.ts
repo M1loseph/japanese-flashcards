@@ -1,4 +1,4 @@
-import { type TranslatedJapaneseText, type WordBag } from '../../types';
+import { type TranslatedJapaneseText, type WordBag } from '../../types.ts';
 
 const countingLongCylindricalThings: TranslatedJapaneseText[] = [
     {

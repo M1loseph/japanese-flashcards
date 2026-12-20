@@ -1,10 +1,10 @@
 import { useEffect, useState, type FC, type ReactNode } from 'react';
-import { findWordById } from '../../japanese/search';
+import { findWordById } from '../../japanese/search.ts';
 import type { FlashcardSession } from '../../types/FlashcardSession';
-import { GameStateSchema, type GameState, type GameType } from '../../types/GameState';
-import { shuffleArray } from '../../utils';
-import { useMarkWordsAsReviewedBatch } from '../SRS';
-import { GameContext } from './GameContext';
+import { GameStateSchema, type GameState, type GameType } from '../../types/GameState.ts';
+import { shuffleArray } from '../../utils.ts';
+import { useMarkWordsAsReviewedBatch } from '../SRS/index.ts';
+import { GameContext } from './GameContext.ts';
 
 const RANDOM_SHUFFLE_GAME_STATE_KEY = 'randomShuffleGameState';
 

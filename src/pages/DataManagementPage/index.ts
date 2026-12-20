@@ -1,1 +1,1 @@
-export { default } from './DataManagementPage';
+export { default } from './DataManagementPage.tsx';

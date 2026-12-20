@@ -1,8 +1,8 @@
 import { render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { describe, expect, it, vi } from 'vitest';
-import { type TranslationLanguage, TranslationLanguages } from '../types/TranslationLanguage';
-import { LanguageSelector } from './LanguageSelector';
+import { type TranslationLanguage, TranslationLanguages } from '../types/TranslationLanguage.ts';
+import { LanguageSelector } from './LanguageSelector.tsx';
 
 describe('LanguageSelector', () => {
     it('renders country flags alongside language names', () => {

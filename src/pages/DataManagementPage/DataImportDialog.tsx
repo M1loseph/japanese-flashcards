@@ -1,7 +1,7 @@
 import { useState, type ChangeEvent, type FC } from 'react';
-import { useHardText } from '../../services/HardWordsContext';
-import { planSRSImportMerge, WordLearningProgress } from '../../services/SRS';
-import { useMergeSRSWords, useReplaceSRSWords } from '../../services/SRS/srsHooks';
+import { useHardText } from '../../services/HardWordsContext/index.ts';
+import { planSRSImportMerge, WordLearningProgress } from '../../services/SRS/index.ts';
+import { useMergeSRSWords, useReplaceSRSWords } from '../../services/SRS/srsHooks.ts';
 import type { ExportedData } from '../../types/ExportedData';
 
 interface DataImportDialogProps {

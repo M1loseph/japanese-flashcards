@@ -1,5 +1,5 @@
 import type { FC, ReactNode } from 'react';
-import { Header } from '../../components/Header';
+import { Header } from '../../components/Header.tsx';
 
 interface FixedSizePageProps {
     children: ReactNode;

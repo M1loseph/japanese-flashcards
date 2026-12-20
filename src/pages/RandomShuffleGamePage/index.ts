@@ -1,1 +1,1 @@
-export { default } from './RandomShuffleGamePage';
+export { default } from './RandomShuffleGamePage.tsx';

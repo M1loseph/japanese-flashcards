@@ -1,5 +1,5 @@
 import type { TextWithPronunciation } from '../japanese/types';
-import { useApplicationUserSetting } from '../services/ApplicationUserSetting';
+import { useApplicationUserSetting } from '../services/ApplicationUserSetting/index.ts';
 
 export const useMainText = (word: TextWithPronunciation): string => {
     const { simplifiedMode } = useApplicationUserSetting();

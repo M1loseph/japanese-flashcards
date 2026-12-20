@@ -1,7 +1,7 @@
 import { useEffect, useState, type FC, type ReactNode } from 'react';
 import * as z from 'zod';
-import { availableWordBags, type TranslatedJapaneseText } from '../../japanese';
-import { HardTextContext } from './HardTextContext';
+import { availableWordBags, type TranslatedJapaneseText } from '../../japanese/index.ts';
+import { HardTextContext } from './HardTextContext.ts';
 
 const HARD_TEXT_KEY = 'hardWords';
 

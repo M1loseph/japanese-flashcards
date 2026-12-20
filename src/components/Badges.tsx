@@ -7,8 +7,8 @@ import {
     type TranslatedJapaneseText,
     type TranslatedJapaneseTextType,
     type Verb,
-} from '../japanese/types';
-import { useSRSWord } from '../services/SRS/srsHooks';
+} from '../japanese/types.ts';
+import { useSRSWord } from '../services/SRS/srsHooks.ts';
 
 type BadgeMetadata = {
     color: string;

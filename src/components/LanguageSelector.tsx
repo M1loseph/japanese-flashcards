@@ -1,7 +1,7 @@
 import { FlagGB, FlagPL } from '@tabler/flags-react';
 import { type FC } from 'react';
-import { type TranslationLanguage, TranslationLanguages } from '../types/TranslationLanguage';
-import { BigButton } from './BigButton';
+import { type TranslationLanguage, TranslationLanguages } from '../types/TranslationLanguage.ts';
+import { BigButton } from './BigButton.tsx';
 
 interface LanguageSelectorProps {
     selectedLanguage: TranslationLanguage;

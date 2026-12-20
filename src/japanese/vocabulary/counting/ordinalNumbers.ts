@@ -71,6 +71,13 @@ const ordinalNumbers: TranslatedJapaneseText[] = [
         pl: 'Dziesiąty',
         jp: { text: '十番', pronunciation: 'じゅうばん' },
     },
+    {
+        id: 'cae04db9-9664-4e25-bd2b-37348558ed8d',
+        type: 'numeral',
+        en: 'What number',
+        pl: 'Który numer',
+        jp: { text: '何番', pronunciation: 'なんばん' },
+    },
 ];
 
 export const ordinalNumbersBag: WordBag = {

@@ -4,9 +4,9 @@ import userEvent from '@testing-library/user-event';
 import type { ComponentProps, ReactNode } from 'react';
 import { MemoryRouter, Route, Routes, useLocation } from 'react-router';
 import { describe, expect, it, vi } from 'vitest';
-import { GameContext } from '../../services/GameContext';
+import { GameContext } from '../../services/GameContext/index.ts';
 import type { GameState } from '../../types/GameState';
-import SummaryPage from './SummaryPage';
+import SummaryPage from './SummaryPage.tsx';
 
 vi.mock('./Confetti', () => ({
     Confetti: () => null,

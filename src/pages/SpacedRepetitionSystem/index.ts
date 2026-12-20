@@ -1,1 +1,1 @@
-export { SpacedRepetitionSystemPage } from './SpacedRepetitionSystem';
+export { SpacedRepetitionSystemPage } from './SpacedRepetitionSystem.tsx';

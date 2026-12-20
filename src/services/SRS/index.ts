@@ -1,10 +1,10 @@
+export type { UpcomingReviewDay } from './srsFunctions';
 export {
     generateStatistics,
     generateUpcomingReviewSchedule,
     listWordsToReview,
     selectNewRandomWords,
-} from './srsFunctions';
-export type { UpcomingReviewDay } from './srsFunctions';
+} from './srsFunctions.ts';
 export {
     useAddNewWordsToSRS,
     useAllSRSWords,
@@ -12,7 +12,7 @@ export {
     useMergeSRSWords,
     useSRSWord,
     useSRSWords,
-} from './srsHooks';
-export { planSRSImportMerge } from './srsImport';
-export { SRS_STAGES } from './Stages';
-export { WordLearningProgress } from './types';
+} from './srsHooks.ts';
+export { planSRSImportMerge } from './srsImport.ts';
+export { SRS_STAGES } from './Stages.ts';
+export { WordLearningProgress } from './types.ts';

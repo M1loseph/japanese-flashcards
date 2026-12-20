@@ -1,7 +1,7 @@
 import { IconArrowsUpDown, IconClockHour2, IconHome, IconSearch } from '@tabler/icons-react';
 import type { FC } from 'react';
 import { Link } from 'react-router-dom';
-import { useDrawer } from '../services/DrawerContext';
+import { useDrawer } from '../services/DrawerContext/index.ts';
 
 const APP_VERSION = import.meta.env.DEV ? 'Local Development' : import.meta.env.VITE_APP_VERSION;
 const ICON_SIZE = 20;

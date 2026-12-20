@@ -5,8 +5,8 @@ import type { GodanVerb, IchidanVerb, IrregularVerb, Pronunciation } from '../..
 import {
     ApplicationUserSettingContext,
     type ApplicationUserSettingContextType,
-} from '../../../../services/ApplicationUserSetting';
-import { VerbDescription } from './VerbDescription';
+} from '../../../../services/ApplicationUserSetting/index.ts';
+import { VerbDescription } from './VerbDescription.tsx';
 
 const renderVerbDescription = (verb: GodanVerb | IchidanVerb | IrregularVerb, simplifiedMode = false) => {
     const applicationUserSetting: ApplicationUserSettingContextType = {

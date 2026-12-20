@@ -3,8 +3,8 @@ import { render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import type { UpcomingReviewDay } from '../../services/SRS';
-import { generateUpcomingReviewSchedule } from '../../services/SRS';
-import { UpcomingReviewsChart } from './UpcomingReviewsChart';
+import { generateUpcomingReviewSchedule } from '../../services/SRS/index.ts';
+import { UpcomingReviewsChart } from './UpcomingReviewsChart.tsx';
 
 vi.mock('../../services/SRS', () => ({
     generateUpcomingReviewSchedule: vi.fn(),

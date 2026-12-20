@@ -2,5 +2,5 @@ export {
     ApplicationUserSettingContext,
     useApplicationUserSetting,
     type ApplicationUserSettingContextType,
-} from './ApplicationUserSettingContext';
-export { ApplicationUserSettingProvider } from './ApplicationUserSettingProvider';
+} from './ApplicationUserSettingContext.ts';
+export { ApplicationUserSettingProvider } from './ApplicationUserSettingProvider.tsx';

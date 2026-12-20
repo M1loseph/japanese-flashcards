@@ -9,14 +9,14 @@ import {
 } from '@tabler/icons-react';
 import { useState, type FC } from 'react';
 import { useDropzone } from 'react-dropzone';
-import { Card } from '../../components/Card';
-import { PageTitle } from '../../components/PageTitle';
-import { Toast } from '../../components/Toast';
-import { useHardText } from '../../services/HardWordsContext';
-import { useAllSRSWords } from '../../services/SRS';
-import { ExportedDataSchema, type ExportedData } from '../../types/ExportedData';
-import { ScrollablePage } from '../common/ScrollablePage';
-import { DataImportDialog } from './DataImportDialog';
+import { Card } from '../../components/Card.tsx';
+import { PageTitle } from '../../components/PageTitle.tsx';
+import { Toast } from '../../components/Toast.tsx';
+import { useHardText } from '../../services/HardWordsContext/index.ts';
+import { useAllSRSWords } from '../../services/SRS/index.ts';
+import { ExportedDataSchema, type ExportedData } from '../../types/ExportedData.ts';
+import { ScrollablePage } from '../common/ScrollablePage.tsx';
+import { DataImportDialog } from './DataImportDialog.tsx';
 
 const DataManagementPage: FC = () => {
     const [importedApplicationState, setImportedApplicationState] = useState<ExportedData>();

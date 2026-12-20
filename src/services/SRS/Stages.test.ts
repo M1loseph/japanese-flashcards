@@ -1,6 +1,6 @@
 import { describe, expect, it, vi } from 'vitest';
-import dayjs from '../../dayjs';
-import { createSRSStages } from './Stages';
+import dayjs from '../../dayjs.ts';
+import { createSRSStages } from './Stages.ts';
 
 describe('SRS stages', () => {
     it.each([

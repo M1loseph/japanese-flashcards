@@ -2,7 +2,7 @@ import { render, screen } from '@testing-library/react';
 import { MemoryRouter, Outlet, Route, Routes } from 'react-router-dom';
 import { describe, expect, it } from 'vitest';
 import type { WordBag } from '../../japanese/types';
-import { CultureNotesTab } from './CultureNotesTab';
+import { CultureNotesTab } from './CultureNotesTab.tsx';
 
 const bag: WordBag = {
     id: 'ea053297-9592-45fc-be6e-6a48da0980d1',

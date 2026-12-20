@@ -1,6 +1,6 @@
 import { render } from '@testing-library/react';
 import { describe, expect, it } from 'vitest';
-import ProgressBar from './ProgressBar';
+import ProgressBar from './ProgressBar.tsx';
 
 describe('ProgressBar', () => {
     it('renders the ProgressBar component with the correct title and progress', () => {

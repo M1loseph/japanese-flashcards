@@ -2,11 +2,11 @@ import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { act, render, renderHook, screen } from '@testing-library/react';
 import type { FC, ReactNode } from 'react';
 import { describe, expect, it } from 'vitest';
-import { availableWordBags } from '../japanese';
+import { availableWordBags } from '../japanese/index.ts';
 import type { TranslatedJapaneseText } from '../japanese/types';
-import { useAddNewWordsToSRS } from '../services/SRS';
-import { TimeContextProvider } from '../services/Time';
-import { Badges } from './Badges';
+import { useAddNewWordsToSRS } from '../services/SRS/index.ts';
+import { TimeContextProvider } from '../services/Time/index.ts';
+import { Badges } from './Badges.tsx';
 
 const noun: TranslatedJapaneseText = {
     id: 'd1f8c8b2-3c4e-4b8a-9f8b-2d8c8b2c4e4f',

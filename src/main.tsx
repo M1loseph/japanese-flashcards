@@ -3,21 +3,21 @@ import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import { createBrowserRouter, Navigate, RouterProvider } from 'react-router-dom';
 import './index.css';
-import BagPage, { CultureNotesTab, WordsTab } from './pages/BagPage';
-import { DrawerLayout } from './pages/common/DrawerLayout';
-import DataManagementPage from './pages/DataManagementPage';
-import MainPage from './pages/MainPage';
-import RandomShuffleGamePage from './pages/RandomShuffleGamePage';
-import SearchPage from './pages/SearchPage';
-import { SpacedRepetitionSystemPage } from './pages/SpacedRepetitionSystem';
-import SummaryPage from './pages/SummaryPage';
-import { ApplicationUserSettingProvider } from './services/ApplicationUserSetting';
-import { DrawerProvider } from './services/DrawerContext';
-import { GameContextProvider } from './services/GameContext';
-import { GameSettingsProvider } from './services/GameStateContext';
-import { HardTextProvider } from './services/HardWordsContext';
-import { StreakContextProvider } from './services/StreakContext';
-import { TimeContextProvider } from './services/Time';
+import BagPage, { CultureNotesTab, WordsTab } from './pages/BagPage/index.ts';
+import { DrawerLayout } from './pages/common/DrawerLayout.tsx';
+import DataManagementPage from './pages/DataManagementPage/index.ts';
+import MainPage from './pages/MainPage/index.ts';
+import RandomShuffleGamePage from './pages/RandomShuffleGamePage/index.ts';
+import SearchPage from './pages/SearchPage/index.ts';
+import { SpacedRepetitionSystemPage } from './pages/SpacedRepetitionSystem/index.ts';
+import SummaryPage from './pages/SummaryPage/index.ts';
+import { ApplicationUserSettingProvider } from './services/ApplicationUserSetting/index.ts';
+import { DrawerProvider } from './services/DrawerContext/index.ts';
+import { GameContextProvider } from './services/GameContext/index.ts';
+import { GameSettingsProvider } from './services/GameStateContext/index.ts';
+import { HardTextProvider } from './services/HardWordsContext/index.ts';
+import { StreakContextProvider } from './services/StreakContext/index.ts';
+import { TimeContextProvider } from './services/Time/index.ts';
 
 const router = createBrowserRouter([
     {

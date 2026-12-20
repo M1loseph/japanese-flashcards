@@ -1,2 +1,2 @@
-export { DrawerContext, useDrawer } from './DrawerContext';
-export { DrawerProvider } from './DrawerContextProvider';
+export { DrawerContext, useDrawer } from './DrawerContext.ts';
+export { DrawerProvider } from './DrawerContextProvider.tsx';
