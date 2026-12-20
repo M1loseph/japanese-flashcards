@@ -141,6 +141,13 @@ const countingCountries: TranslatedJapaneseText[] = [
         pl: 'Dwadzieścia krajów',
         jp: { text: '二十か国', pronunciation: ['にじゅっかこく', 'にじっかこく'] },
     },
+    {
+        id: '55891852-9495-4bfd-91af-905c51af0492',
+        type: 'numeral',
+        en: 'How many countries',
+        pl: 'Ile krajów',
+        jp: { text: '何か国', pronunciation: 'なんかこく' }
+    },
 ];
 
 export const countingCountriesBag: WordBag = {

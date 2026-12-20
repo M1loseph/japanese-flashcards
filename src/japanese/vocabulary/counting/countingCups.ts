@@ -141,6 +141,13 @@ const countingCups: TranslatedJapaneseText[] = [
         pl: 'Dwadzieścia filiżanek',
         jp: { text: '二十杯', pronunciation: ['にじゅっぱい', 'にじっぱい'] },
     },
+    {
+        id: '788f70a5-7d48-4711-b440-24fbcc27ef5e',
+        type: 'numeral',
+        en: 'How many cups',
+        pl: 'Ile filiżanek',
+        jp: { text: '何杯', pronunciation: 'なんばい' }
+    },
 ];
 
 export const countingCupsBag: WordBag = {

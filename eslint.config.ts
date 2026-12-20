@@ -30,7 +30,7 @@ export default defineConfig([
             globals: globals.browser,
         },
         rules: {
-            'import-x/extensions': ['error', 'never'],
+            'import-x/extensions': ['error', 'always'],
         },
     },
     reactHooks.configs.flat['recommended-latest'],

@@ -126,4 +126,18 @@ describe('vocabulary', () => {
             });
         });
     });
+
+    it('all counting bags must have a question word', () => {
+        const knownExceptions = new Set([
+            '05253d28-8ebf-4793-bcb2-11b117a36f86',
+        ]);
+        const allowedQuestionWords = ['何', 'いくつ'];
+        availableWordBags.forEach((bag) => {
+            if (bag.category !== 'counting' || knownExceptions.has(bag.id)) {
+                return;
+            }
+            const hasQuestionWord = bag.words.some((word) => allowedQuestionWords.some((qw) => word.jp.text.includes(qw)));
+            expect(hasQuestionWord , `Counting bag ${bag.name} should have a question word`).toBe(true);
+        });
+    });
 });
