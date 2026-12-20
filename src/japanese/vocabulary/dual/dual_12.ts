@@ -94,7 +94,7 @@ const dual_12: TranslatedJapaneseText[] = [
         id: 'eb96e1cf-05c1-4f3c-be83-5353abc2ab8c',
         type: 'noun',
         en: 'Listening comprehension test',
-        pl: 'Test ze słuchu',
+        pl: 'Test rozumienia ze słuchu',
         jp: { text: '聴解テスト', pronunciation: 'ちょうかいテスト' },
     },
     {
@@ -168,7 +168,7 @@ const dual_12: TranslatedJapaneseText[] = [
         type: 'adjective',
         adjective_type: 'i-adjective',
         en: 'Thin / Slim',
-        pl: 'Chudy / Szczupły',
+        pl: 'Chudy / Szczupły / Cienki / Wąski',
         jp: { text: '細い', pronunciation: 'ほそい' },
     },
     {
@@ -218,6 +218,49 @@ const dual_12: TranslatedJapaneseText[] = [
         en: 'Grove / Forest (manmade or sparse)',
         pl: 'Gaj / Las (zasadzony przez człowieka lub rzadki)',
         jp: { text: '林', pronunciation: 'はやし' },
+    },
+    {
+        id: '4d542c20-1e63-4f20-a5b7-c150de40d513',
+        type: 'phrase',
+        formality: 'formal',
+        en: 'Five items cost five hundred yen.',
+        pl: 'Pięć sztuk kosztowało pięćset jenów.',
+        jp: { text: '五つで五百円でした。', pronunciation: 'いつつでごひゃくえんでした。' },
+    },
+    {
+        id: 'b4b32ef5-7ae5-4c5a-9437-f28ddf33be61',
+        type: 'adverb',
+        en: 'How / In what way / How about (formal)',
+        pl: 'Jak / W jaki sposób / A co z (formalnie)',
+        jp: { text: 'いかが' },
+        description: "It's a more formal version of 'どう'.",
+    },
+    {
+        id: '8dbb84db-debe-4114-983f-ba0723029a62',
+        type: 'phrase',
+        formality: 'formal',
+        en: 'Please turn right at the next traffic light.',
+        pl: 'Proszę skręcić w prawo na następnych światłach.',
+        jp: { text: '次の信号を右に曲がってください。', pronunciation: 'つぎのしんごうをみぎにまがってください。' },
+    },
+    {
+        id: 'e9f7338b-4b23-42ce-ab11-ce9211e1ebae',
+        type: 'adjective',
+        adjective_type: 'i-adjective',
+        en: 'Round',
+        pl: 'Okrągły',
+        jp: { text: '丸い', pronunciation: 'まるい' },
+    },
+    {
+        id: '301b82aa-2cc8-4e6a-ad47-b2c33cf55ec2',
+        type: 'phrase',
+        formality: 'formal',
+        en: 'The sweets I bought yesterday were round and had a beautiful color.',
+        pl: 'Słodycze, które kupiłem wczoraj, były okrągłe i miały piękny kolor.',
+        jp: {
+            text: '昨日買ったお菓子は丸くて色がきれいでした。',
+            pronunciation: 'きのうかったおかしはまるくていろがきれいでした。',
+        },
     },
 ];
 
