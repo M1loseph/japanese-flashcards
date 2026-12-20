@@ -44,6 +44,7 @@ export const SpacedRepetitionSystemPage: FC = () => {
     const [toastType, setToastType] = useState<'success' | 'warning'>('success');
 
     const wordBagsWithNewWords: WordBagWithNewWords[] = availableWordBags
+        .filter((bag) => bag.category !== 'duolingo')
         .map((bag) => {
             const bagWordIds = bag.words.map((w) => w.id);
             const wordsInProgressIds = srsWords ? srsWords.map((w) => w.wordId) : [];

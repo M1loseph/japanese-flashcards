@@ -46,6 +46,7 @@ const family: TranslatedJapaneseText[] = [
     {
         id: '979e79d9-c5d7-4439-af9b-711843393816',
         type: 'phrase',
+        formality: 'does-not-apply',
         en: 'Younger sister (direct)',
         pl: 'Młodsza siostra (forma bezpośrednia)',
         jp: { text: 'Her name 😊' },
@@ -66,7 +67,8 @@ const family: TranslatedJapaneseText[] = [
     },
     {
         id: '4dbae313-16ae-4873-962c-0de1162299c0',
-        type: 'noun',
+        type: 'phrase',
+        formality: 'does-not-apply',
         en: 'Younger brother (direct)',
         pl: 'Młodszy brat (forma bezpośrednia)',
         jp: { text: 'His name 😊' },
@@ -361,6 +363,7 @@ const family: TranslatedJapaneseText[] = [
     {
         id: '034b5d7d-7aa1-4bba-9449-ef0ae25c0b94',
         type: 'phrase',
+        formality: 'does-not-apply',
         en: 'Grandparents (honorific)',
         pl: 'Dziadkowie (forma honoryfikatywna)',
         jp: { text: 'お祖父さんとお祖母さん', pronunciation: 'おじいさんとおばあさん' },
