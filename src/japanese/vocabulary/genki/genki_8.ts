@@ -280,6 +280,7 @@ const genki_8: TranslatedJapaneseText[] = [
         id: 'c37ee90c-77e9-4b08-9f33-2711cfcf6a60',
         type: 'verb',
         verb_type: 'iku',
+        transitivity: 'unspecified',
         en: 'To take something along',
         pl: 'Brać coś ze sobą',
         jp: { text: '持って行く', pronunciation: 'もっていく' },
