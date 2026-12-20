@@ -1,2 +1,2 @@
-export { useHardText } from './HardTextContext';
-export { HardTextProvider } from './HardTextProvider';
+export { useHardText } from './HardTextContext.ts';
+export { HardTextProvider } from './HardTextProvider.tsx';

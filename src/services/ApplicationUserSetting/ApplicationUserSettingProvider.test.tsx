@@ -1,9 +1,9 @@
 import { render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { TranslationLanguages } from '../../types/TranslationLanguage';
-import { useApplicationUserSetting } from './ApplicationUserSettingContext';
-import { ApplicationUserSettingProvider } from './ApplicationUserSettingProvider';
+import { TranslationLanguages } from '../../types/TranslationLanguage.ts';
+import { useApplicationUserSetting } from './ApplicationUserSettingContext.ts';
+import { ApplicationUserSettingProvider } from './ApplicationUserSettingProvider.tsx';
 
 const APPLICATION_USER_SETTING_KEY = 'applicationUserSetting';
 

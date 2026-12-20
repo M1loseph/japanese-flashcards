@@ -1,5 +1,5 @@
 import { type FC, type ReactNode } from 'react';
-import { TimeContext, type TimeContextType } from './TimeContext';
+import { TimeContext, type TimeContextType } from './TimeContext.ts';
 
 interface TimeContextProviderProps {
     children: ReactNode;

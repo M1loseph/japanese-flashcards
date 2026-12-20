@@ -1,2 +1,2 @@
-export { TimeContext, useTimeContext } from './TimeContext';
-export { TimeContextProvider } from './TimeContextProvider';
+export { TimeContext, useTimeContext } from './TimeContext.ts';
+export { TimeContextProvider } from './TimeContextProvider.tsx';

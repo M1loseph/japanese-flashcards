@@ -1,6 +1,6 @@
 import { render } from '@testing-library/react';
 import { describe, expect, it, vi } from 'vitest';
-import { Toast } from './Toast';
+import { Toast } from './Toast.tsx';
 
 describe('Toast', () => {
     it('renders the Toast component with the correct message and type', () => {

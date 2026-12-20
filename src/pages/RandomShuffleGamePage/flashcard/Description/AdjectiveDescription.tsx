@@ -1,8 +1,8 @@
 import { type FC } from 'react';
-import { useMainText, useSecondaryText } from '../../../../hooks/useText';
+import { useMainText, useSecondaryText } from '../../../../hooks/useText.ts';
 import type { Adjective } from '../../../../japanese/types';
-import { mapPronunciation } from '../../../../utils';
-import { DescriptionElement } from './DescriptionElement';
+import { mapPronunciation } from '../../../../utils.ts';
+import { DescriptionElement } from './DescriptionElement.tsx';
 
 interface AdjectiveDescriptionProps {
     adjective: Adjective;

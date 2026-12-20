@@ -1,7 +1,7 @@
 import { IconStar, IconStarFilled } from '@tabler/icons-react';
 import { type FC } from 'react';
 import type { TranslatedJapaneseText } from '../japanese';
-import { useHardText } from '../services/HardWordsContext';
+import { useHardText } from '../services/HardWordsContext/index.ts';
 
 type HardWordIconSize = 'sm' | 'md';
 

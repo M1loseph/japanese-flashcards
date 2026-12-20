@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { WordLearningProgress, WordLearningProgressEntity } from './types';
+import { WordLearningProgress, WordLearningProgressEntity } from './types.ts';
 
 const makeWord = (nextReview: Date, level = 1): WordLearningProgressEntity => ({
     wordId: nextReview.toISOString(),

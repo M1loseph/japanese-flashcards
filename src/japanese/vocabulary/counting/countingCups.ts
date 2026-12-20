@@ -146,7 +146,7 @@ const countingCups: TranslatedJapaneseText[] = [
         type: 'numeral',
         en: 'How many cups',
         pl: 'Ile filiżanek',
-        jp: { text: '何杯', pronunciation: 'なんばい' }
+        jp: { text: '何杯', pronunciation: 'なんばい' },
     },
 ];
 

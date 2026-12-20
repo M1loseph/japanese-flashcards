@@ -1,9 +1,9 @@
 import { fireEvent, render, screen } from '@testing-library/react';
 import { createMemoryRouter, RouterProvider } from 'react-router-dom';
 import { describe, expect, it } from 'vitest';
-import { GameContext } from '../services/GameContext';
+import { GameContext } from '../services/GameContext/index.ts';
 import type { GameState } from '../types/GameState';
-import { ExistingGameAlert } from './ExistingGameAlert';
+import { ExistingGameAlert } from './ExistingGameAlert.tsx';
 
 const renderAlert = (gameState: GameState | undefined) => {
     const router = createMemoryRouter([{ path: '*', element: <ExistingGameAlert /> }], {

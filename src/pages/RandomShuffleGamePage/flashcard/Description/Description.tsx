@@ -1,7 +1,7 @@
 import { type FC } from 'react';
 import type { TranslatedJapaneseText } from '../../../../japanese/types';
-import { AdjectiveDescription } from './AdjectiveDescription';
-import { VerbDescription } from './VerbDescription';
+import { AdjectiveDescription } from './AdjectiveDescription.tsx';
+import { VerbDescription } from './VerbDescription.tsx';
 
 interface DescriptionProps {
     showAnswer: boolean;

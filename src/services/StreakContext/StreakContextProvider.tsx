@@ -1,7 +1,7 @@
 import { useEffect, useState, type FC, type ReactNode } from 'react';
 import * as z from 'zod';
-import dayjs from '../../dayjs';
-import { StreakContext } from './StreakContext';
+import dayjs from '../../dayjs.ts';
+import { StreakContext } from './StreakContext.ts';
 
 const STREAK_DATA_KEY = 'streakData';
 

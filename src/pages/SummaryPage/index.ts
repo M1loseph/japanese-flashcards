@@ -1,1 +1,1 @@
-export { default } from './SummaryPage';
+export { default } from './SummaryPage.tsx';

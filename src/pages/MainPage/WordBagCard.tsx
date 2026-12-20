@@ -1,7 +1,7 @@
 import { IconZoom } from '@tabler/icons-react';
 import { type FC } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { type WordBag } from '../../japanese/types';
+import { type WordBag } from '../../japanese/types.ts';
 
 interface WordBagCardProps {
     bag: WordBag;

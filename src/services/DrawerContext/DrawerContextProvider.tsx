@@ -1,5 +1,5 @@
 import { type FC, type ReactNode, useState } from 'react';
-import { DrawerContext } from './DrawerContext';
+import { DrawerContext } from './DrawerContext.ts';
 
 interface DrawerProviderProps {
     children: ReactNode;

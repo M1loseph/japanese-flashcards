@@ -2,9 +2,9 @@ import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { act, renderHook, waitFor } from '@testing-library/react';
 import { type ReactNode } from 'react';
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { availableWordBags } from '../../japanese';
-import { TimeContextProvider } from '../Time';
-import { MINIMUM_LEVEL } from './Stages';
+import { availableWordBags } from '../../japanese/index.ts';
+import { TimeContextProvider } from '../Time/index.ts';
+import { MINIMUM_LEVEL } from './Stages.ts';
 import {
     useAddNewWordsToSRS,
     useAllSRSWords,
@@ -13,9 +13,9 @@ import {
     useReplaceSRSWords,
     useSRSWord,
     useSRSWords,
-} from './srsHooks';
-import { db } from './srsdb';
-import { WordLearningProgress, WordLearningProgressEntity } from './types';
+} from './srsHooks.ts';
+import { db } from './srsdb.ts';
+import { WordLearningProgress, WordLearningProgressEntity } from './types.ts';
 
 const createQueryClient = () =>
     new QueryClient({

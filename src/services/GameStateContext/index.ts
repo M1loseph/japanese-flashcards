@@ -1,4 +1,4 @@
-import { GameSettingsContext, useGameSettingsContext } from './GameSettingsContext';
-import { GameSettingsProvider } from './GameSettingsContextProvider';
+import { GameSettingsContext, useGameSettingsContext } from './GameSettingsContext.ts';
+import { GameSettingsProvider } from './GameSettingsContextProvider.tsx';
 
 export { GameSettingsContext, GameSettingsProvider, useGameSettingsContext };

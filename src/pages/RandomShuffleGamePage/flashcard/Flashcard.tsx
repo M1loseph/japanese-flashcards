@@ -1,12 +1,12 @@
 import { IconArrowBackUp } from '@tabler/icons-react';
 import { motion } from 'motion/react';
 import { forwardRef, useImperativeHandle, useState } from 'react';
-import { Badges } from '../../../components/Badges';
-import { HardTextIcon } from '../../../components/HardTextIcon';
+import { Badges } from '../../../components/Badges.tsx';
+import { HardTextIcon } from '../../../components/HardTextIcon.tsx';
 import type { TranslatedJapaneseText } from '../../../japanese';
-import { type TranslationLanguage } from '../../../types/TranslationLanguage';
-import { Description } from './Description';
-import { FlashcardMainText } from './FlashcardMainText';
+import { type TranslationLanguage } from '../../../types/TranslationLanguage.ts';
+import { Description } from './Description/index.ts';
+import { FlashcardMainText } from './FlashcardMainText.tsx';
 
 interface FlashcardProps {
     card: TranslatedJapaneseText;

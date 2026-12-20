@@ -1,5 +1,5 @@
 import { useState, type FC, type ReactNode } from 'react';
-import { GameSettingsContext } from './GameSettingsContext';
+import { GameSettingsContext } from './GameSettingsContext.ts';
 
 interface GameSettingsProviderProps {
     children: ReactNode;

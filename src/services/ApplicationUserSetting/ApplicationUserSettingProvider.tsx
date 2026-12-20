@@ -4,8 +4,8 @@ import {
     TranslationLanguages,
     TranslationLanguagesSchema,
     type TranslationLanguage,
-} from '../../types/TranslationLanguage';
-import { ApplicationUserSettingContext } from './ApplicationUserSettingContext';
+} from '../../types/TranslationLanguage.ts';
+import { ApplicationUserSettingContext } from './ApplicationUserSettingContext.ts';
 
 const APPLICATION_USER_SETTING_KEY = 'applicationUserSetting';
 

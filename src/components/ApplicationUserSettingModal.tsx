@@ -1,9 +1,9 @@
 import { IconBook, IconHorseToy } from '@tabler/icons-react';
 import { type FC } from 'react';
 import { createPortal } from 'react-dom';
-import { useApplicationUserSetting } from '../services/ApplicationUserSetting';
-import { BigButton } from './BigButton';
-import { LanguageSelector } from './LanguageSelector';
+import { useApplicationUserSetting } from '../services/ApplicationUserSetting/index.ts';
+import { BigButton } from './BigButton.tsx';
+import { LanguageSelector } from './LanguageSelector.tsx';
 
 interface ApplicationUserSettingModalProps {
     open: boolean;

@@ -146,7 +146,7 @@ const countingCountries: TranslatedJapaneseText[] = [
         type: 'numeral',
         en: 'How many countries',
         pl: 'Ile krajów',
-        jp: { text: '何か国', pronunciation: 'なんかこく' }
+        jp: { text: '何か国', pronunciation: 'なんかこく' },
     },
 ];
 

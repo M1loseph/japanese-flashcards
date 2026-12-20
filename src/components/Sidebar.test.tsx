@@ -1,7 +1,7 @@
 import { render, screen } from '@testing-library/react';
 import { MemoryRouter } from 'react-router-dom';
 import { describe, expect, it, vi } from 'vitest';
-import { Sidebar } from './Sidebar';
+import { Sidebar } from './Sidebar.tsx';
 
 vi.mock('../services/DrawerContext', () => ({
     useDrawer: () => ({ toggleDrawer: vi.fn() }),

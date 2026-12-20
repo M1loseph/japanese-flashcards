@@ -2,8 +2,8 @@ import { render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { describe, expect, it, vi } from 'vitest';
 import type { TranslatedJapaneseText } from '../japanese';
-import { HardTextContext, type HardTextContextType } from '../services/HardWordsContext/HardTextContext';
-import { HardTextIcon } from './HardTextIcon';
+import { HardTextContext, type HardTextContextType } from '../services/HardWordsContext/HardTextContext.ts';
+import { HardTextIcon } from './HardTextIcon.tsx';
 
 const mockWord: TranslatedJapaneseText = {
     id: '8b2071ca-2293-4ee7-8ff7-3d6283f469c8',

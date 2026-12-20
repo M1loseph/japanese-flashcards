@@ -1,5 +1,5 @@
 import * as z from 'zod';
-import { FlashcardSessionSchema } from './FlashcardSession';
+import { FlashcardSessionSchema } from './FlashcardSession.ts';
 
 const GameTypeSchema = z.union([z.literal('practice'), z.literal('srs')]);
 

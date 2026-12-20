@@ -1,11 +1,11 @@
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
-import dayjs from '../../dayjs';
-import { findWordById } from '../../japanese/search';
-import { useTimeContext } from '../Time';
-import { db } from './srsdb';
-import { planSRSImportMerge } from './srsImport';
-import { MAXIMUM_LEVEL, MINIMUM_LEVEL, SRS_STAGES } from './Stages';
-import { WordLearningProgress } from './types';
+import dayjs from '../../dayjs.ts';
+import { findWordById } from '../../japanese/search.ts';
+import { useTimeContext } from '../Time/index.ts';
+import { db } from './srsdb.ts';
+import { planSRSImportMerge } from './srsImport.ts';
+import { MAXIMUM_LEVEL, MINIMUM_LEVEL, SRS_STAGES } from './Stages.ts';
+import { WordLearningProgress } from './types.ts';
 
 const addWordsToSRS = async (wordIds: readonly string[], now: Date) => {
     const newProgressEntries = wordIds.map((wordId) => ({

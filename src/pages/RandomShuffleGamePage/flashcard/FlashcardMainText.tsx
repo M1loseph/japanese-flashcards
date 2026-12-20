@@ -1,6 +1,6 @@
 import { type FC } from 'react';
-import { TextWithJishoLinks } from '../../../components/TextWithJishoLinks';
-import { useMainText, useSecondaryText } from '../../../hooks/useText';
+import { TextWithJishoLinks } from '../../../components/TextWithJishoLinks.tsx';
+import { useMainText, useSecondaryText } from '../../../hooks/useText.ts';
 import type { TextWithPronunciation } from '../../../japanese/types';
 
 interface FlashcardMainTextProps {

@@ -1,14 +1,14 @@
 import { type FC, useEffect, useRef, useState } from 'react';
 import { Navigate, useNavigate } from 'react-router';
-import { usePreventAccidentalLeave } from '../../hooks/usePreventAccidentalLeave';
-import { findWordById } from '../../japanese/search';
-import { useApplicationUserSetting } from '../../services/ApplicationUserSetting';
-import { useGameContext } from '../../services/GameContext';
-import { useStreak } from '../../services/StreakContext';
-import { FixedSizePage } from '../common/FixedSizePage';
-import Flashcard, { type FlashcardHandle } from './flashcard/Flashcard';
-import { FlashcardButtons } from './flashcard/FlashcardButtons';
-import ProgressBar from './flashcard/ProgressBar';
+import { usePreventAccidentalLeave } from '../../hooks/usePreventAccidentalLeave.ts';
+import { findWordById } from '../../japanese/search.ts';
+import { useApplicationUserSetting } from '../../services/ApplicationUserSetting/index.ts';
+import { useGameContext } from '../../services/GameContext/index.ts';
+import { useStreak } from '../../services/StreakContext/index.ts';
+import { FixedSizePage } from '../common/FixedSizePage.tsx';
+import Flashcard, { type FlashcardHandle } from './flashcard/Flashcard.tsx';
+import { FlashcardButtons } from './flashcard/FlashcardButtons.tsx';
+import ProgressBar from './flashcard/ProgressBar.tsx';
 
 const RandomShuffleGamePage: FC = () => {
     const { gameState, markCurrentFlashcard, skipRemainingFlashcards, undoLastAction } = useGameContext();

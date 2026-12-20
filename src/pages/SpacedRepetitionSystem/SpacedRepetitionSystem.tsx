@@ -1,12 +1,12 @@
 import { IconArrowRight, IconBolt, IconFlame, IconListDetails, IconPlus } from '@tabler/icons-react';
 import { useState, type FC } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { Card } from '../../components/Card';
-import { ExistingGameAlert } from '../../components/ExistingGameAlert';
-import { PageTitle } from '../../components/PageTitle';
-import { Toast } from '../../components/Toast';
-import { availableWordBags, type WordBag } from '../../japanese';
-import { useGameContext } from '../../services/GameContext';
+import { Card } from '../../components/Card.tsx';
+import { ExistingGameAlert } from '../../components/ExistingGameAlert.tsx';
+import { PageTitle } from '../../components/PageTitle.tsx';
+import { Toast } from '../../components/Toast.tsx';
+import { availableWordBags, type WordBag } from '../../japanese/index.ts';
+import { useGameContext } from '../../services/GameContext/index.ts';
 import {
     generateStatistics,
     listWordsToReview,
@@ -14,10 +14,10 @@ import {
     SRS_STAGES,
     useAddNewWordsToSRS,
     useSRSWords,
-} from '../../services/SRS';
-import { useStreak } from '../../services/StreakContext';
-import { ScrollablePage } from '../common/ScrollablePage';
-import { UpcomingReviewsChart } from './UpcomingReviewsChart';
+} from '../../services/SRS/index.ts';
+import { useStreak } from '../../services/StreakContext/index.ts';
+import { ScrollablePage } from '../common/ScrollablePage.tsx';
+import { UpcomingReviewsChart } from './UpcomingReviewsChart.tsx';
 
 const WORD_COUNT_OPTIONS = [5, 10, 15] as const;
 

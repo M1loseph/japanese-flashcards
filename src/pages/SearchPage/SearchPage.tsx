@@ -1,12 +1,12 @@
 import { IconZoom } from '@tabler/icons-react';
 import { useState, type FC } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
-import { PageTitle } from '../../components/PageTitle';
-import { searchWordsMatchingQuery } from '../../japanese/search';
+import { PageTitle } from '../../components/PageTitle.tsx';
+import { searchWordsMatchingQuery } from '../../japanese/search.ts';
 import type { TranslatedJapaneseText, WordBag } from '../../japanese/types';
-import { useApplicationUserSetting } from '../../services/ApplicationUserSetting';
-import { Word } from '../BagPage/Word';
-import { ScrollablePage } from '../common/ScrollablePage';
+import { useApplicationUserSetting } from '../../services/ApplicationUserSetting/index.ts';
+import { Word } from '../BagPage/Word.tsx';
+import { ScrollablePage } from '../common/ScrollablePage.tsx';
 
 const SEARCH_KEY = 'q';
 const LIMIT_OF_WORDS = 20;

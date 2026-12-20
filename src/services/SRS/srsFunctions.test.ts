@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { generateUpcomingReviewSchedule, listWordsToReview } from './srsFunctions';
-import { WordLearningProgress, WordLearningProgressEntity } from './types';
+import { generateUpcomingReviewSchedule, listWordsToReview } from './srsFunctions.ts';
+import { WordLearningProgress, WordLearningProgressEntity } from './types.ts';
 
 const makeWord = (nextReview: Date, level = 1): WordLearningProgressEntity => ({
     wordId: nextReview.toISOString(),

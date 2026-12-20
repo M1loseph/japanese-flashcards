@@ -1,2 +1,2 @@
-export { useStreak } from './StreakContext';
-export { StreakContextProvider } from './StreakContextProvider';
+export { useStreak } from './StreakContext.ts';
+export { StreakContextProvider } from './StreakContextProvider.tsx';

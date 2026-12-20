@@ -1,8 +1,8 @@
 import type { FC } from 'react';
-import { useMainText, useSecondaryText } from '../../../../hooks/useText';
+import { useMainText, useSecondaryText } from '../../../../hooks/useText.ts';
 import type { GodanVerb, IchidanVerb, IrregularVerb, TextWithPronunciation } from '../../../../japanese/types';
-import { mapPronunciation } from '../../../../utils';
-import { DescriptionElement } from './DescriptionElement';
+import { mapPronunciation } from '../../../../utils.ts';
+import { DescriptionElement } from './DescriptionElement.tsx';
 
 interface VerbDescriptionProps {
     verb: GodanVerb | IchidanVerb | IrregularVerb;

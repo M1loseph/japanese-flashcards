@@ -11,13 +11,13 @@ import {
 } from '@tabler/icons-react';
 import { type FC } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { ExistingGameAlert } from '../../components/ExistingGameAlert';
-import { availableWordBags, findBagById } from '../../japanese';
-import { type WordBag, type WordBagCategory } from '../../japanese/types';
-import { useGameContext } from '../../services/GameContext';
-import { useGameSettingsContext } from '../../services/GameStateContext';
-import { ScrollablePage } from '../common/ScrollablePage';
-import { CategorySection } from './CategorySection';
+import { ExistingGameAlert } from '../../components/ExistingGameAlert.tsx';
+import { availableWordBags, findBagById } from '../../japanese/index.ts';
+import { type WordBag, type WordBagCategory } from '../../japanese/types.ts';
+import { useGameContext } from '../../services/GameContext/index.ts';
+import { useGameSettingsContext } from '../../services/GameStateContext/index.ts';
+import { ScrollablePage } from '../common/ScrollablePage.tsx';
+import { CategorySection } from './CategorySection.tsx';
 
 const MainPage: FC = () => {
     const navigate = useNavigate();

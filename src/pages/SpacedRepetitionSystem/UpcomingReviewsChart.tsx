@@ -1,7 +1,7 @@
 import { IconArrowLeft } from '@tabler/icons-react';
 import { useState, type FC } from 'react';
-import { Card } from '../../components/Card';
-import { generateUpcomingReviewSchedule, type WordLearningProgress } from '../../services/SRS';
+import { Card } from '../../components/Card.tsx';
+import { generateUpcomingReviewSchedule, type WordLearningProgress } from '../../services/SRS/index.ts';
 
 interface UpcomingReviewsChartProps {
     reviews?: readonly WordLearningProgress[];

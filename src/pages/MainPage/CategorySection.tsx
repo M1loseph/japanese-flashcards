@@ -1,7 +1,7 @@
 import { IconChevronDown, type Icon } from '@tabler/icons-react';
 import { useState, type FC } from 'react';
-import { type WordBag } from '../../japanese/types';
-import { WordBagCard } from './WordBagCard';
+import { type WordBag } from '../../japanese/types.ts';
+import { WordBagCard } from './WordBagCard.tsx';
 
 interface CategorySectionProps {
     title: string;

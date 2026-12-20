@@ -1,9 +1,9 @@
 import { type FC } from 'react';
-import { Badges } from '../../components/Badges';
-import { HardTextIcon } from '../../components/HardTextIcon';
-import { TextWithJishoLinks } from '../../components/TextWithJishoLinks';
+import { Badges } from '../../components/Badges.tsx';
+import { HardTextIcon } from '../../components/HardTextIcon.tsx';
+import { TextWithJishoLinks } from '../../components/TextWithJishoLinks.tsx';
 import type { TranslatedJapaneseText } from '../../japanese/types';
-import { useApplicationUserSetting } from '../../services/ApplicationUserSetting';
+import { useApplicationUserSetting } from '../../services/ApplicationUserSetting/index.ts';
 
 interface WordProps {
     word: TranslatedJapaneseText;

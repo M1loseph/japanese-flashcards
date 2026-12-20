@@ -3,11 +3,11 @@ import { render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { MemoryRouter } from 'react-router-dom';
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { ApplicationUserSettingProvider } from '../../services/ApplicationUserSetting';
-import { DrawerProvider } from '../../services/DrawerContext';
-import { HardTextProvider } from '../../services/HardWordsContext';
-import { db } from '../../services/SRS/srsdb';
-import DataManagementPage from './DataManagementPage';
+import { ApplicationUserSettingProvider } from '../../services/ApplicationUserSetting/index.ts';
+import { DrawerProvider } from '../../services/DrawerContext/index.ts';
+import { HardTextProvider } from '../../services/HardWordsContext/index.ts';
+import { db } from '../../services/SRS/srsdb.ts';
+import DataManagementPage from './DataManagementPage.tsx';
 
 const renderDataManagementPage = () => {
     const queryClient = new QueryClient({

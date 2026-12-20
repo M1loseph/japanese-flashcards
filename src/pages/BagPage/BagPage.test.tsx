@@ -1,11 +1,11 @@
 import { render, screen } from '@testing-library/react';
 import { createMemoryRouter, RouterProvider } from 'react-router-dom';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { findBagById } from '../../japanese';
+import { findBagById } from '../../japanese/index.ts';
 import type { WordBag } from '../../japanese/types';
-import { ApplicationUserSettingProvider } from '../../services/ApplicationUserSetting';
-import { DrawerProvider } from '../../services/DrawerContext';
-import BagPage from './BagPage';
+import { ApplicationUserSettingProvider } from '../../services/ApplicationUserSetting/index.ts';
+import { DrawerProvider } from '../../services/DrawerContext/index.ts';
+import BagPage from './BagPage.tsx';
 
 vi.mock('../../japanese', () => ({
     findBagById: vi.fn(),
