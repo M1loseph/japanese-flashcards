@@ -30,6 +30,22 @@ const akikoConversations_1: TranslatedJapaneseText[] = [
         pl: 'Wyspa',
         jp: { text: '島', pronunciation: 'しま' },
     },
+    {
+        id: '9a0e9062-bee7-4bfd-9d5f-176d6c292f0f',
+        type: 'noun',
+        en: 'Nature',
+        pl: 'Natura',
+        jp: { text: '自然', pronunciation: 'しぜん' },
+    },
+    {
+        id: '360dd11d-1b7e-43be-9ae3-ff9391563acf',
+        type: 'verb',
+        verb_type: 'ichidan',
+        transitivity: 'transitive',
+        en: 'To build',
+        pl: 'Budować',
+        jp: { text: '建てる', pronunciation: 'たてる' },
+    },
 ];
 
 export const akikoConversations_1Bag: WordBag = {
