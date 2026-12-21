@@ -23,6 +23,13 @@ const akikoConversations_1: TranslatedJapaneseText[] = [
         pl: 'Zamek',
         jp: { text: '城', pronunciation: 'しろ' },
     },
+    {
+        id: 'a5503fbe-23f9-420c-ad8d-08934949b2d6',
+        type: 'noun',
+        en: 'Island',
+        pl: 'Wyspa',
+        jp: { text: '島', pronunciation: 'しま' },
+    },
 ];
 
 export const akikoConversations_1Bag: WordBag = {
