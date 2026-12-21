@@ -33,7 +33,7 @@ const japaneseWithShun_1: TranslatedJapaneseText[] = [
     },
 ];
 
-export const japaneseWithShunBag_1: WordBag = {
+export const japaneseWithShun_1Bag: WordBag = {
     id: 'a595d86b-c84f-4e09-9352-0c0134956a16',
     name: 'Japanese with Shun #1',
     category: 'other',

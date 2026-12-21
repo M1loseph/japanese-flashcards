@@ -1,6 +1,7 @@
 import { toRomaji } from 'wanakana';
 import type { TranslationLanguage } from '../types/TranslationLanguage';
 import type { TranslatedJapaneseText, WordBag } from './types';
+import { akikoConversations_1Bag } from './vocabulary/akikoConversation.ts';
 import { countingAgeBag } from './vocabulary/counting/countingAge.ts';
 import { countingBigThingsBag } from './vocabulary/counting/countingBigThings.ts';
 import { countingBooksBag } from './vocabulary/counting/countingBooks.ts';
@@ -17,7 +18,6 @@ import { countingSmallThingsBag } from './vocabulary/counting/countingSmallThing
 import { countingThinObjectsBag } from './vocabulary/counting/countingThinObjects.ts';
 import { numbersBag } from './vocabulary/counting/numbers.ts';
 import { ordinalNumbersBag } from './vocabulary/counting/ordinalNumbers.ts';
-import { directionsBag } from './vocabulary/directions.ts';
 import { dual10Bag } from './vocabulary/dual/dual_10.ts';
 import { dual11Bag } from './vocabulary/dual/dual_11.ts';
 import { dual12Bag } from './vocabulary/dual/dual_12.ts';
@@ -42,7 +42,8 @@ import { duolingo6Bag } from './vocabulary/duolingo/duolingo_6.ts';
 import { duolingo7Bag } from './vocabulary/duolingo/duolingo_7.ts';
 import { duolingo8Bag } from './vocabulary/duolingo/duolingo_8.ts';
 import { duolingo9Bag } from './vocabulary/duolingo/duolingo_9.ts';
-import { familyBag } from './vocabulary/family.ts';
+import { directionsBag } from './vocabulary/essential/directions.ts';
+import { familyBag } from './vocabulary/essential/family.ts';
 import { genki0Bag } from './vocabulary/genki/genki_0.tsx';
 import { genki1Bag } from './vocabulary/genki/genki_1.ts';
 import { genki10Bag } from './vocabulary/genki/genki_10.ts';
@@ -69,7 +70,7 @@ import { countriesAsiaBag } from './vocabulary/geography/countriesAsia.ts';
 import { countriesEuropeBag } from './vocabulary/geography/countriesEurope.ts';
 import { planetsBag } from './vocabulary/geography/planets.ts';
 import { survivalPhrases_1Bag } from './vocabulary/japanesePod101/survivalPhrases_1.ts';
-import { japaneseWithShunBag_1 } from './vocabulary/japaneseWithShun.ts';
+import { japaneseWithShun_1Bag } from './vocabulary/japaneseWithShun.ts';
 import { sakura1_1Bag } from './vocabulary/sakura/trimester_1/sakura_1.ts';
 import { sakura1_10Bag } from './vocabulary/sakura/trimester_1/sakura_10.ts';
 import { sakura1_11Bag } from './vocabulary/sakura/trimester_1/sakura_11.ts';
@@ -280,7 +281,8 @@ export const availableWordBags: readonly WordBag[] = [
     sakura5_10Bag,
     sakura5_11Bag,
     sakura5_12Bag,
-    japaneseWithShunBag_1,
+    japaneseWithShun_1Bag,
+    akikoConversations_1Bag,
     survivalPhrases_1Bag,
     usefulPhrasesBag,
     dual1_4Bag,

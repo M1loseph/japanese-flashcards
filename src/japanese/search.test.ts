@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import type { TranslationLanguage } from '../types/TranslationLanguage';
 import { findBagById, searchWordsMatchingQuery } from './search.ts';
 import type { TranslatedJapaneseText, WordBag } from './types';
-import { familyBag } from './vocabulary/family.ts';
+import { familyBag } from './vocabulary/essential/family.ts';
 
 describe('findBagById', () => {
     it('returns the correct bag for a valid id', () => {
