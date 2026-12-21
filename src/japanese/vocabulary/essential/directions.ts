@@ -1,4 +1,4 @@
-import type { TranslatedJapaneseText, WordBag } from '../types';
+import type { TranslatedJapaneseText, WordBag } from '../../types';
 
 const directions: TranslatedJapaneseText[] = [
     {
