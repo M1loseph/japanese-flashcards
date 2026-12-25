@@ -4,6 +4,7 @@ import type { TranslatedJapaneseText, WordBag } from './types';
 import { akikoConversations_1Bag } from './vocabulary/akikoConversation.ts';
 import { countingAgeBag } from './vocabulary/counting/countingAge.ts';
 import { countingBigThingsBag } from './vocabulary/counting/countingBigThings.ts';
+import { countingBirdsBag } from './vocabulary/counting/countingBirds.ts';
 import { countingBooksBag } from './vocabulary/counting/countingBooks.ts';
 import { countingCountriesBag } from './vocabulary/counting/countingCountries.ts';
 import { countingCupsBag } from './vocabulary/counting/countingCups.ts';
@@ -151,6 +152,7 @@ export const availableWordBags: readonly WordBag[] = [
     familyBag,
     numbersBag,
     countingAgeBag,
+    countingBirdsBag,
     countingBooksBag,
     countingBigThingsBag,
     countingSmallThingsBag,
