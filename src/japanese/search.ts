@@ -23,6 +23,7 @@ import { dual10Bag } from './vocabulary/dual/dual_10.ts';
 import { dual11Bag } from './vocabulary/dual/dual_11.ts';
 import { dual12Bag } from './vocabulary/dual/dual_12.ts';
 import { dual13Bag } from './vocabulary/dual/dual_13.ts';
+import { dual14Bag } from './vocabulary/dual/dual_14.ts';
 import { dual1_4Bag } from './vocabulary/dual/dual_1_4.ts';
 import { dual5_7Bag } from './vocabulary/dual/dual_5_7.ts';
 import { dual8Bag } from './vocabulary/dual/dual_8.ts';
@@ -295,6 +296,7 @@ export const availableWordBags: readonly WordBag[] = [
     dual11Bag,
     dual12Bag,
     dual13Bag,
+    dual14Bag,
 ] as const;
 
 export const findBagById: (id: string) => WordBag | undefined = (() => {
