@@ -1,9 +1,8 @@
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { act, renderHook, waitFor } from '@testing-library/react';
 import { type ReactNode } from 'react';
-import { afterEach, describe, expect, it, vi } from 'vitest';
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { availableWordBags } from '../../japanese/index.ts';
-import { TimeContextProvider } from '../Time/index.ts';
 import { MINIMUM_LEVEL } from './Stages.ts';
 import {
     useAddNewWordsToSRS,
@@ -27,17 +26,7 @@ const createQueryClient = () =>
 
 const createWrapper = (queryClient: QueryClient) => {
     return ({ children }: { children: ReactNode }) => {
-        return (
-            <QueryClientProvider client={queryClient}>
-                <TimeContextProvider
-                    timeProvider={{
-                        now: () => new Date('2026-01-01T00:00:00.000Z'),
-                    }}
-                >
-                    {children}
-                </TimeContextProvider>
-            </QueryClientProvider>
-        );
+        return <QueryClientProvider client={queryClient}>{children}</QueryClientProvider>;
     };
 };
 
@@ -62,7 +51,13 @@ const getWordBag = (minimumWords = 1) => {
     return wordBag;
 };
 
+beforeEach(() => {
+    vi.useFakeTimers({ toFake: ['Date'] });
+    vi.setSystemTime(new Date('2026-01-01T00:00:00.000Z'));
+});
+
 afterEach(async () => {
+    vi.useRealTimers();
     await db.wordProgress.clear();
 });
 
@@ -389,6 +384,32 @@ describe('SRS hooks', () => {
     });
 
     describe('useMarkWordsAsReviewedBatch', () => {
+        it('uses the current system time when adding and reviewing a word', async () => {
+            const wordId = getWordBag().words[0].id;
+            const queryClient = createQueryClient();
+            const addWords = renderHook(() => useAddNewWordsToSRS(), { wrapper: createWrapper(queryClient) });
+            const reviewWords = renderHook(() => useMarkWordsAsReviewedBatch(), {
+                wrapper: createWrapper(queryClient),
+            });
+
+            vi.setSystemTime(new Date('2026-02-01T10:00:00.000Z'));
+            await act(async () => {
+                await addWords.result.current.mutateAsync([wordId]);
+            });
+            expect((await db.wordProgress.get({ wordId }))?.nextReview).toEqual(new Date('2026-02-01T10:00:00.000Z'));
+
+            vi.setSystemTime(new Date('2026-02-02T10:00:00.000Z'));
+            await act(async () => {
+                await reviewWords.result.current.mutateAsync([{ wordId, correct: true }]);
+            });
+            expect(await db.wordProgress.get({ wordId })).toEqual({
+                wordId,
+                level: 1,
+                lastReviewed: new Date('2026-02-02T10:00:00.000Z'),
+                nextReview: new Date('2026-02-02T14:00:00.000Z'),
+            });
+        });
+
         it('uses level one delay after a correct level-zero review', async () => {
             const wordId = getWordBag().words[0].id;
             const queryClient = createQueryClient();

@@ -28,6 +28,17 @@ describe('listWordsToReview', () => {
             reviews.map((review) => review.wordId),
         );
     });
+
+    it('excludes Sage words from due reviews when requested', () => {
+        const now = new Date(2026, 8, 20, 14, 0);
+        const reviews = [
+            new WordLearningProgress({ wordId: 'sage-word', nextReview: now, level: 9 }),
+            new WordLearningProgress({ wordId: 'master-word', nextReview: now, level: 8 }),
+        ];
+
+        expect(listWordsToReview(reviews, now)).toEqual(['sage-word', 'master-word']);
+        expect(listWordsToReview(reviews, now, true)).toEqual(['master-word']);
+    });
 });
 
 describe('generateUpcomingReviewSchedule', () => {
@@ -56,5 +67,20 @@ describe('generateUpcomingReviewSchedule', () => {
         expect(schedule[0].reviewCount).toBe(0);
         expect(schedule[1].reviewCount).toBe(1);
         expect(schedule[1].hourlyReviewCounts[0]).toBe(1);
+    });
+
+    it('excludes Sage words from upcoming reviews when requested', () => {
+        const now = new Date(2026, 8, 20, 14, 0);
+        const reviews = [
+            new WordLearningProgress({ wordId: 'sage-word', nextReview: new Date(2026, 8, 20, 16, 0), level: 9 }),
+            new WordLearningProgress({ wordId: 'master-word', nextReview: new Date(2026, 8, 20, 17, 0), level: 8 }),
+        ];
+
+        const unfilteredSchedule = generateUpcomingReviewSchedule(reviews, now);
+        const schedule = generateUpcomingReviewSchedule(reviews, now, true);
+
+        expect(unfilteredSchedule[0].reviewCount).toBe(2);
+        expect(schedule[0].reviewCount).toBe(1);
+        expect(schedule[0].hourlyReviewCounts[17]).toBe(1);
     });
 });

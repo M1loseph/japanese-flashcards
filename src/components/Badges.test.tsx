@@ -5,7 +5,6 @@ import { describe, expect, it } from 'vitest';
 import { availableWordBags } from '../japanese/index.ts';
 import type { TranslatedJapaneseText } from '../japanese/types';
 import { useAddNewWordsToSRS } from '../services/SRS/index.ts';
-import { TimeContextProvider } from '../services/Time/index.ts';
 import { Badges } from './Badges.tsx';
 
 const noun: TranslatedJapaneseText = {
@@ -137,11 +136,7 @@ const phrase: TranslatedJapaneseText = {
 const wrapper = () => {
     const queryClient = new QueryClient();
     return ({ children }: { children: ReactNode }) => {
-        return (
-            <QueryClientProvider client={queryClient}>
-                <TimeContextProvider>{children}</TimeContextProvider>
-            </QueryClientProvider>
-        );
+        return <QueryClientProvider client={queryClient}>{children}</QueryClientProvider>;
     };
 };
 

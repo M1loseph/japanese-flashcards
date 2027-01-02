@@ -6,6 +6,7 @@ import { generateUpcomingReviewSchedule, type WordLearningProgress } from '../..
 interface UpcomingReviewsChartProps {
     reviews?: readonly WordLearningProgress[];
     chartStartDate: Date;
+    excludeSageFromSRSReviews?: boolean;
 }
 
 interface ReviewBarProps {
@@ -56,9 +57,15 @@ const ReviewBar: FC<ReviewBarProps> = ({ label, reviewCount, largestReviewCount,
 
 const getWeekdayLabel = (date: Date) => new Intl.DateTimeFormat('en-US', { weekday: 'short' }).format(date);
 
-export const UpcomingReviewsChart: FC<UpcomingReviewsChartProps> = ({ reviews, chartStartDate }) => {
+export const UpcomingReviewsChart: FC<UpcomingReviewsChartProps> = ({
+    reviews,
+    chartStartDate,
+    excludeSageFromSRSReviews = false,
+}) => {
     const [selectedDayIndex, setSelectedDayIndex] = useState<number>();
-    const schedule = reviews ? generateUpcomingReviewSchedule(reviews, chartStartDate) : undefined;
+    const schedule = reviews
+        ? generateUpcomingReviewSchedule(reviews, chartStartDate, excludeSageFromSRSReviews)
+        : undefined;
     const selectedDay = selectedDayIndex === undefined ? undefined : schedule?.[selectedDayIndex];
     const hourlyReviews =
         selectedDay?.hourlyReviewCounts.flatMap((reviewCount, hour) =>

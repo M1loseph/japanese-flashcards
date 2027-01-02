@@ -11,7 +11,14 @@ interface ApplicationUserSettingModalProps {
 }
 
 export const ApplicationUserSettingModal: FC<ApplicationUserSettingModalProps> = ({ open, onClose }) => {
-    const { selectedLanguage, setSelectedLanguage, simplifiedMode, setSimplifiedMode } = useApplicationUserSetting();
+    const {
+        selectedLanguage,
+        setSelectedLanguage,
+        simplifiedMode,
+        setSimplifiedMode,
+        excludeSageFromSRSReviews,
+        setExcludeSageFromSRSReviews,
+    } = useApplicationUserSetting();
 
     const handleKeyDown = (event: React.KeyboardEvent<HTMLDialogElement>) => {
         if (event.key === 'Escape') {
@@ -49,6 +56,21 @@ export const ApplicationUserSettingModal: FC<ApplicationUserSettingModalProps> =
                             icon={<IconHorseToy />}
                         />
                     </div>
+                </div>
+
+                <div className="divider"></div>
+
+                <h3 className="text-base font-semibold text-slate-600 mb-2">SPACED REPETITION SYSTEM</h3>
+                <div className="p-3">
+                    <label className="label cursor-pointer justify-start gap-3">
+                        <input
+                            type="checkbox"
+                            className="checkbox"
+                            checked={excludeSageFromSRSReviews}
+                            onChange={(event) => setExcludeSageFromSRSReviews(event.target.checked)}
+                        />
+                        <span>Exclude Sage words from SRS reviews</span>
+                    </label>
                 </div>
 
                 <div className="divider"></div>

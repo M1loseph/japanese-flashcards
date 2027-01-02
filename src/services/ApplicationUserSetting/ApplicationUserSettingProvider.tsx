@@ -13,6 +13,7 @@ const ApplicationUserSettingSchema = z.object({
     version: z.literal(1),
     selectedLanguage: TranslationLanguagesSchema,
     simplifiedMode: z.boolean(),
+    excludeSageFromSRSReviews: z.boolean().default(false),
 });
 
 type ApplicationUserSetting = z.infer<typeof ApplicationUserSettingSchema>;
@@ -21,6 +22,7 @@ const defaultApplicationUserSetting: ApplicationUserSetting = {
     version: 1,
     selectedLanguage: TranslationLanguages.ENGLISH,
     simplifiedMode: false,
+    excludeSageFromSRSReviews: false,
 };
 
 const readApplicationUserSetting = (): ApplicationUserSetting => {
@@ -50,6 +52,10 @@ export const ApplicationUserSettingProvider: FC<{ children: ReactNode }> = ({ ch
         setSetting((currentSetting) => ({ ...currentSetting, simplifiedMode }));
     };
 
+    const setExcludeSageFromSRSReviews = (excludeSageFromSRSReviews: boolean) => {
+        setSetting((currentSetting) => ({ ...currentSetting, excludeSageFromSRSReviews }));
+    };
+
     return (
         <ApplicationUserSettingContext.Provider
             value={{
@@ -57,6 +63,8 @@ export const ApplicationUserSettingProvider: FC<{ children: ReactNode }> = ({ ch
                 setSelectedLanguage,
                 simplifiedMode: setting.simplifiedMode,
                 setSimplifiedMode,
+                excludeSageFromSRSReviews: setting.excludeSageFromSRSReviews,
+                setExcludeSageFromSRSReviews,
             }}
         >
             {children}
