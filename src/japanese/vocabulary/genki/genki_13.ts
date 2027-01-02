@@ -213,8 +213,8 @@ const genki_13: TranslatedJapaneseText[] = [
         id: 'a875a2b3-b512-40ff-bba5-9c8f8df31ab0',
         type: 'adjective',
         adjective_type: 'i-adjective',
-        en: 'Hot and spicy',
-        pl: 'Gorący i ostry',
+        en: 'Hot / Spicy',
+        pl: 'Ostry / Pikantny',
         jp: { text: '辛い', pronunciation: 'からい' },
     },
     {
