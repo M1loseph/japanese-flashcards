@@ -53,6 +53,7 @@ import { genki10PhrasesBag } from './vocabulary/genki/genki_10_phrases.ts';
 import { genki11Bag } from './vocabulary/genki/genki_11.ts';
 import { genki12Bag } from './vocabulary/genki/genki_12.ts';
 import { genki12PhrasesBag } from './vocabulary/genki/genki_12_phrases.ts';
+import { genki13Bag } from './vocabulary/genki/genki_13.ts';
 import { genki1MajorsBag } from './vocabulary/genki/genki_1_majors.ts';
 import { genki2Bag } from './vocabulary/genki/genki_2.ts';
 import { genki3Bag } from './vocabulary/genki/genki_3.ts';
@@ -72,7 +73,7 @@ import { countriesAsiaBag } from './vocabulary/geography/countriesAsia.ts';
 import { countriesEuropeBag } from './vocabulary/geography/countriesEurope.ts';
 import { planetsBag } from './vocabulary/geography/planets.ts';
 import { survivalPhrases_1Bag } from './vocabulary/japanesePod101/survivalPhrases_1.ts';
-import { japaneseWithShun_1Bag } from './vocabulary/japaneseWithShun.ts';
+import { japaneseWithShun_1Bag } from './vocabulary/japaneseWithShun/japaneseWithShun_1.ts';
 import { sakura1_1Bag } from './vocabulary/sakura/trimester_1/sakura_1.ts';
 import { sakura1_10Bag } from './vocabulary/sakura/trimester_1/sakura_10.ts';
 import { sakura1_11Bag } from './vocabulary/sakura/trimester_1/sakura_11.ts';
@@ -221,6 +222,7 @@ export const availableWordBags: readonly WordBag[] = [
     genki11Bag,
     genki12Bag,
     genki12PhrasesBag,
+    genki13Bag,
     sakura1_1Bag,
     sakura1_2Bag,
     sakura1_3Bag,
