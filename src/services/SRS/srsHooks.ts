@@ -1,7 +1,6 @@
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import dayjs from '../../dayjs.ts';
 import { findWordById } from '../../japanese/search.ts';
-import { useTimeContext } from '../Time/index.ts';
 import { db } from './srsdb.ts';
 import { planSRSImportMerge } from './srsImport.ts';
 import { MAXIMUM_LEVEL, MINIMUM_LEVEL, SRS_STAGES } from './Stages.ts';
@@ -43,12 +42,11 @@ export const useAllSRSWords = () => {
 
 export const useAddNewWordsToSRS = () => {
     const queryClient = useQueryClient();
-    const timeProvider = useTimeContext();
 
     return useMutation({
         mutationKey: ['addNewWordsToSRS'],
         mutationFn: async (wordIds: readonly string[]) => {
-            const now = timeProvider.currentTime();
+            const now = new Date();
             await addWordsToSRS(wordIds, now);
         },
         onSuccess: () => {
@@ -136,14 +134,13 @@ const markWordAsReviewed = async (wordId: string, correct: boolean, now: Date) =
 
 export const useMarkWordsAsReviewedBatch = () => {
     const queryClient = useQueryClient();
-    const timeProvider = useTimeContext();
 
     return useMutation({
         mutationKey: ['markWordsAsReviewedBatch '],
         mutationFn: async (reviews: { wordId: string; correct: boolean }[]) => {
             await db.transaction('rw', db.wordProgress, async () => {
                 for (const { wordId, correct } of reviews) {
-                    await markWordAsReviewed(wordId, correct, timeProvider.currentTime());
+                    await markWordAsReviewed(wordId, correct, new Date());
                 }
             });
         },

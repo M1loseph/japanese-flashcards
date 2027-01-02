@@ -17,7 +17,6 @@ import { GameContextProvider } from './services/GameContext/index.ts';
 import { GameSettingsProvider } from './services/GameStateContext/index.ts';
 import { HardTextProvider } from './services/HardWordsContext/index.ts';
 import { StreakContextProvider } from './services/StreakContext/index.ts';
-import { TimeContextProvider } from './services/Time/index.ts';
 
 const router = createBrowserRouter([
     {
@@ -93,21 +92,19 @@ const queryClient = new QueryClient({
 createRoot(root).render(
     <StrictMode>
         <QueryClientProvider client={queryClient}>
-            <TimeContextProvider>
-                <DrawerProvider>
-                    <HardTextProvider>
-                        <StreakContextProvider>
-                            <ApplicationUserSettingProvider>
-                                <GameSettingsProvider>
-                                    <GameContextProvider>
-                                        <RouterProvider router={router} />
-                                    </GameContextProvider>
-                                </GameSettingsProvider>
-                            </ApplicationUserSettingProvider>
-                        </StreakContextProvider>
-                    </HardTextProvider>
-                </DrawerProvider>
-            </TimeContextProvider>
+            <DrawerProvider>
+                <HardTextProvider>
+                    <StreakContextProvider>
+                        <ApplicationUserSettingProvider>
+                            <GameSettingsProvider>
+                                <GameContextProvider>
+                                    <RouterProvider router={router} />
+                                </GameContextProvider>
+                            </GameSettingsProvider>
+                        </ApplicationUserSettingProvider>
+                    </StreakContextProvider>
+                </HardTextProvider>
+            </DrawerProvider>
         </QueryClientProvider>
     </StrictMode>,
 );

@@ -9,7 +9,6 @@ import { DrawerProvider } from '../../services/DrawerContext/index.ts';
 import { GameContextProvider } from '../../services/GameContext/index.ts';
 import { db } from '../../services/SRS/srsdb.ts';
 import { StreakContextProvider } from '../../services/StreakContext/index.ts';
-import { TimeContextProvider } from '../../services/Time/index.ts';
 import { TranslationLanguages } from '../../types/TranslationLanguage.ts';
 import { SpacedRepetitionSystemPage } from './SpacedRepetitionSystem.tsx';
 
@@ -33,17 +32,15 @@ const renderPage = () => {
     return render(
         <MemoryRouter initialEntries={['/srs']}>
             <QueryClientProvider client={queryClient}>
-                <TimeContextProvider>
-                    <DrawerProvider>
-                        <StreakContextProvider>
-                            <ApplicationUserSettingProvider>
-                                <GameContextProvider>
-                                    <SpacedRepetitionSystemPage />
-                                </GameContextProvider>
-                            </ApplicationUserSettingProvider>
-                        </StreakContextProvider>
-                    </DrawerProvider>
-                </TimeContextProvider>
+                <DrawerProvider>
+                    <StreakContextProvider>
+                        <ApplicationUserSettingProvider>
+                            <GameContextProvider>
+                                <SpacedRepetitionSystemPage />
+                            </GameContextProvider>
+                        </ApplicationUserSettingProvider>
+                    </StreakContextProvider>
+                </DrawerProvider>
             </QueryClientProvider>
         </MemoryRouter>,
     );
