@@ -6,6 +6,7 @@ import { ExistingGameAlert } from '../../components/ExistingGameAlert.tsx';
 import { PageTitle } from '../../components/PageTitle.tsx';
 import { Toast } from '../../components/Toast.tsx';
 import { availableWordBags, type WordBag } from '../../japanese/index.ts';
+import { useApplicationUserSetting } from '../../services/ApplicationUserSetting/index.ts';
 import { useGameContext } from '../../services/GameContext/index.ts';
 import {
     generateStatistics,
@@ -32,7 +33,8 @@ export const SpacedRepetitionSystemPage: FC = () => {
     const navigate = useNavigate();
     const { createNewGame } = useGameContext();
     const { data: srsWords, dataUpdatedAt: srsWordsUpdatedAt } = useSRSWords();
-    const wordsToReview = listWordsToReview(srsWords);
+    const { excludeSageFromSRSReviews } = useApplicationUserSetting();
+    const wordsToReview = listWordsToReview(srsWords, undefined, excludeSageFromSRSReviews);
     const statistics = generateStatistics(srsWords);
     const addNewWordsToSRS = useAddNewWordsToSRS();
     const [selectedWordCount, setSelectedWordCount] = useState<WordCountOption>(10);
@@ -122,7 +124,7 @@ export const SpacedRepetitionSystemPage: FC = () => {
     const numberOfWordsToReview = wordsToReview ? wordsToReview.length : 0;
     const totalWordsInSRS = Array.from(statistics.buckets.values()).reduce((sum, count) => sum + count, 0);
     const newWordsInStage0 = statistics.buckets.get(0);
-    const disableAddFunctionality = (newWordsInStage0 ?? 0) > 0 && numberOfWordsToReview > 0;
+    const disableAddFunctionality = (newWordsInStage0 ?? 0) > 0;
 
     return (
         <ScrollablePage>
@@ -201,7 +203,11 @@ export const SpacedRepetitionSystemPage: FC = () => {
                 </div>
             </section>
 
-            <UpcomingReviewsChart reviews={srsWords} chartStartDate={new Date(srsWordsUpdatedAt)} />
+            <UpcomingReviewsChart
+                reviews={srsWords}
+                chartStartDate={new Date(srsWordsUpdatedAt)}
+                excludeSageFromSRSReviews={excludeSageFromSRSReviews}
+            />
 
             <section aria-label="SRS stages distribution" className="mb-8">
                 <h2 className="text-xl font-bold mb-4">SRS Stages Distribution</h2>

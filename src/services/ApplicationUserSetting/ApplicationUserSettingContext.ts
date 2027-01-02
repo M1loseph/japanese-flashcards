@@ -6,6 +6,8 @@ export interface ApplicationUserSettingContextType {
     setSelectedLanguage: (language: TranslationLanguage) => void;
     simplifiedMode: boolean;
     setSimplifiedMode: (enabled: boolean) => void;
+    excludeSageFromSRSReviews: boolean;
+    setExcludeSageFromSRSReviews: (enabled: boolean) => void;
 }
 
 export const ApplicationUserSettingContext = createContext<ApplicationUserSettingContextType | undefined>(undefined);

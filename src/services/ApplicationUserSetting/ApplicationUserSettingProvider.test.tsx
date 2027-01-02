@@ -8,13 +8,21 @@ import { ApplicationUserSettingProvider } from './ApplicationUserSettingProvider
 const APPLICATION_USER_SETTING_KEY = 'applicationUserSetting';
 
 const SettingsReader = () => {
-    const { selectedLanguage, setSelectedLanguage, simplifiedMode, setSimplifiedMode } = useApplicationUserSetting();
+    const {
+        selectedLanguage,
+        setSelectedLanguage,
+        simplifiedMode,
+        setSimplifiedMode,
+        excludeSageFromSRSReviews,
+        setExcludeSageFromSRSReviews,
+    } = useApplicationUserSetting();
 
     return (
         <>
-            <output>{`${selectedLanguage}-${simplifiedMode}`}</output>
+            <output>{`${selectedLanguage}-${simplifiedMode}-${excludeSageFromSRSReviews}`}</output>
             <button onClick={() => setSelectedLanguage(TranslationLanguages.POLISH)}>Set Polish</button>
             <button onClick={() => setSimplifiedMode(true)}>Enable simplified mode</button>
+            <button onClick={() => setExcludeSageFromSRSReviews(true)}>Exclude Sage from SRS reviews</button>
         </>
     );
 };
@@ -36,11 +44,12 @@ describe('ApplicationUserSettingProvider', () => {
     it('uses and persists the default settings', () => {
         renderProvider();
 
-        expect(screen.getByText('en-false')).toBeInTheDocument();
+        expect(screen.getByText('en-false-false')).toBeInTheDocument();
         expect(JSON.parse(localStorage.getItem(APPLICATION_USER_SETTING_KEY) ?? '')).toEqual({
             version: 1,
             selectedLanguage: TranslationLanguages.ENGLISH,
             simplifiedMode: false,
+            excludeSageFromSRSReviews: false,
         });
     });
 
@@ -52,7 +61,7 @@ describe('ApplicationUserSettingProvider', () => {
 
         renderProvider();
 
-        expect(screen.getByText('pl-true')).toBeInTheDocument();
+        expect(screen.getByText('pl-true-false')).toBeInTheDocument();
     });
 
     it('replaces invalid saved settings with defaults', () => {
@@ -61,11 +70,12 @@ describe('ApplicationUserSettingProvider', () => {
 
         renderProvider();
 
-        expect(screen.getByText('en-false')).toBeInTheDocument();
+        expect(screen.getByText('en-false-false')).toBeInTheDocument();
         expect(JSON.parse(localStorage.getItem(APPLICATION_USER_SETTING_KEY) ?? '')).toEqual({
             version: 1,
             selectedLanguage: TranslationLanguages.ENGLISH,
             simplifiedMode: false,
+            excludeSageFromSRSReviews: false,
         });
     });
 
@@ -75,12 +85,14 @@ describe('ApplicationUserSettingProvider', () => {
 
         await user.click(screen.getByRole('button', { name: 'Set Polish' }));
         await user.click(screen.getByRole('button', { name: 'Enable simplified mode' }));
+        await user.click(screen.getByRole('button', { name: 'Exclude Sage from SRS reviews' }));
 
-        expect(screen.getByText('pl-true')).toBeInTheDocument();
+        expect(screen.getByText('pl-true-true')).toBeInTheDocument();
         expect(JSON.parse(localStorage.getItem(APPLICATION_USER_SETTING_KEY) ?? '')).toEqual({
             version: 1,
             selectedLanguage: TranslationLanguages.POLISH,
             simplifiedMode: true,
+            excludeSageFromSRSReviews: true,
         });
     });
 });

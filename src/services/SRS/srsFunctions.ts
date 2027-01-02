@@ -1,9 +1,16 @@
 import { availableWordBags } from '../../japanese/index.ts';
 import { shuffleArray } from '../../utils.ts';
+import { MAXIMUM_LEVEL } from './Stages.ts';
 import type { WordLearningProgress } from './types';
 
-export const listWordsToReview = (reviews?: readonly WordLearningProgress[], now: Date = new Date()) => {
-    const wordsToReview = (reviews ?? []).filter((review) => review.reviewAt <= now);
+export const listWordsToReview = (
+    reviews?: readonly WordLearningProgress[],
+    now: Date = new Date(),
+    excludeSage = false,
+) => {
+    const wordsToReview = (reviews ?? []).filter(
+        (review) => review.reviewAt <= now && (!excludeSage || review.level !== MAXIMUM_LEVEL),
+    );
     return wordsToReview.map((review) => review.wordId);
 };
 
@@ -32,6 +39,7 @@ export const generateStatistics = (words?: readonly WordLearningProgress[]): SRS
 export const generateUpcomingReviewSchedule = (
     reviews: readonly WordLearningProgress[],
     now: Date = new Date(),
+    excludeSage = false,
 ): UpcomingReviewDay[] => {
     const days = Array.from({ length: 7 }, (_, dayOffset) => ({
         date: new Date(now.getFullYear(), now.getMonth(), now.getDate() + dayOffset),
@@ -42,7 +50,7 @@ export const generateUpcomingReviewSchedule = (
 
     for (const review of reviews) {
         const reviewAt = review.reviewAt;
-        if (reviewAt <= now) {
+        if (reviewAt <= now || (excludeSage && review.level === MAXIMUM_LEVEL)) {
             continue;
         }
 
